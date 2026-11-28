@@ -5,15 +5,15 @@
    Palette: Wada 259 (Lemon Yellow per "aperto", Helvetia Blue per link e intestazioni, Warm Gray per la griglia). */
 :root{
   --bg:#ffffff; --fg:#1d1b1f; --muted:#5f5b52; --grid:#d9d6cc; --head:#f2f1ec; --head-strong:#e4e2d9;
-  --link:#194b91; --open:#f4da27; --open-fg:#1d1b1f; --soon:#e6eef8; --sel:#eef3fb;
+  --link:#194b91; --open:#f4da27; --open-fg:#1d1b1f; --soon:#e6eef8; --roll:#e4efdf; --sel:#eef3fb;
   --f:"Segoe UI",Arial,Helvetica,sans-serif; color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#16181c;--fg:#ecebe6;--muted:#a7a59d;--grid:#33363d;--head:#1f2228;--head-strong:#2a2e35;
-  --link:#8fb3ec;--open:#f4da27;--open-fg:#1d1b1f;--soon:#1e2a3d;--sel:#1c2433;color-scheme:dark}}
+  --link:#8fb3ec;--open:#f4da27;--open-fg:#1d1b1f;--soon:#1e2a3d;--roll:#1f3026;--sel:#1c2433;color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#16181c;--fg:#ecebe6;--muted:#a7a59d;--grid:#33363d;--head:#1f2228;--head-strong:#2a2e35;
-  --link:#8fb3ec;--open:#f4da27;--open-fg:#1d1b1f;--soon:#1e2a3d;--sel:#1c2433;color-scheme:dark}
+  --link:#8fb3ec;--open:#f4da27;--open-fg:#1d1b1f;--soon:#1e2a3d;--roll:#1f3026;--sel:#1c2433;color-scheme:dark}
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font:13px/1.35 var(--f);
@@ -51,6 +51,8 @@ tbody tr{cursor:pointer}
 tbody tr:hover td:not(.rn){background:var(--sel)}
 tr.open-row td.st{background:var(--open);color:var(--open-fg);font-weight:700}
 tr.soon-row td.st{background:var(--soon)}
+tr.rolling-row td.st{background:var(--roll);font-weight:600}
+.theme{margin-left:auto;font:600 12px var(--f);color:var(--fg);background:var(--head);border:1px solid var(--grid);padding:4px 10px;cursor:pointer;border-radius:0}
 td.st{min-width:110px}
 td.off{font-weight:600}
 td.off-bando{color:var(--link)}
@@ -73,12 +75,13 @@ tr.detail dd{margin:0}
 <div class="top">
   <h1>ArchiWorld · Stage tracker 2027</h1>
   <span class="meta" id="meta"></span>
+  <button type="button" class="theme" id="theme"></button>
 </div>
 
 <div class="tabs" id="tabs" role="toolbar" aria-label="Categoria"></div>
 <div class="bar">
   <label for="q">Cerca <input id="q" type="search" placeholder="studio, città, Rhino…"></label>
-  <label for="f-stato">Stato <select id="f-stato"><option value="">Tutti</option><option value="open">Aperti ora</option><option value="soon">In arrivo (120 gg)</option><option value="roll">Per posizione / via università</option><option value="spont">Candidature spontanee</option><option value="closed">Chiusi</option></select></label>
+  <label for="f-stato">Stato <select id="f-stato"><option value="">Tutti</option><option value="open">Aperti ora</option><option value="soon">In arrivo (120 gg)</option><option value="rolling">Rolling (valutate man mano)</option><option value="roll">Per posizione / via università</option><option value="spont">Candidature spontanee</option><option value="closed">Chiusi</option></select></label>
   <label for="f-offerta">Offerta <select id="f-offerta"><option value="">Tutte</option><option value="bando">Bando con date</option><option value="annuncio">Annuncio di stage</option><option value="spontanea">Candidatura spontanea</option><option value="universita">Via università</option></select></label>
   <label for="f-paese">Paese <select id="f-paese"><option value="">Tutti</option></select></label>
   <label for="f-paga">Paga <select id="f-paga"><option value="">Tutte</option><option value="retribuito">Retribuito</option><option value="rimborso">Rimborsi</option><option value="variabile">Variabile</option><option value="non reperito">Non reperita</option></select></label>
@@ -131,7 +134,7 @@ function status(s){
   if(a && a>today) return {k:"soon",label:"Apre "+fmt(a,1),sort:(a-today)/864e5};
   if(s.prossimo){ const p=pd(s.prossimo.mese), g=(p-today)/864e5;
     return g<=120 ? {k:"soon",label:"In arrivo",sort:500+g} : {k:"closed",label:"Chiuso",sort:1000+g}; }
-  if(s.modalita==="rolling") return {k:"roll",label:"Sempre aperto",sort:5000};
+  if(s.modalita==="rolling") return {k:"rolling",label:"Rolling · sempre aperto",sort:4900};
   if(s.modalita==="posizione") return {k:"roll",label:"Per posizione",sort:5100};
   if(s.modalita==="universita") return {k:"roll",label:"Via università",sort:5200};
   return {k:"closed",label:"Chiuso",sort:6000};
@@ -144,7 +147,7 @@ function rowHTML(s,i){
   const c=pd(s.chiude);
   const scad = c ? fmt(c)+(c<today?' <span class="est">(passata)</span>':"") : '<span class="nr">—</span>';
   const pros = s.prossimo ? esc(fmt(pd(s.prossimo.mese),1))+(s.prossimo.stima?' <span class="est">stima</span>':"") : '<span class="nr">—</span>';
-  const cls = s.st.k==="open"?"open-row":s.st.k==="soon"?"soon-row":"";
+  const cls = s.st.k==="open"?"open-row":s.st.k==="soon"?"soon-row":s.st.k==="rolling"?"rolling-row":"";
   let h=`<tr class="${cls}" data-id="${s.id}" tabindex="0" aria-expanded="${state.open===s.id}">
     <td class="rn">${i+1}</td><td class="org">${esc(s.org)}</td><td class="wrap">${esc(s.programma)}</td><td class="off off-${s.offerta}">${OFF[s.offerta]}</td>
     <td>${s.cat.join(", ")}</td><td>${esc(s.citta)}</td><td>${esc(s.paese)}</td>
@@ -180,7 +183,19 @@ function render(){
     : '<tr><td class="rn"></td><td colspan="13" class="empty">Nessuna riga con questi filtri.</td></tr>';
 }
 
+// Giorno / notte: parte dal tema del telefono, il pulsante lo cambia e se lo ricorda.
+function initTheme(){
+  const btn=document.getElementById("theme"), root=document.documentElement;
+  let saved=null; try{saved=localStorage.getItem("aw-theme");}catch(e){}
+  const dark=()=> root.dataset.theme ? root.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  const paint=()=>{btn.textContent=dark()?"☀ Giorno":"☾ Notte"; btn.setAttribute("aria-label",dark()?"Passa al tema chiaro":"Passa al tema scuro");};
+  if(saved) root.dataset.theme=saved;
+  btn.addEventListener("click",()=>{const t=dark()?"light":"dark"; root.dataset.theme=t; try{localStorage.setItem("aw-theme",t);}catch(e){} paint();});
+  paint();
+}
+
 function init(){
+  initTheme();
   const tabs=document.getElementById("tabs");
   tabs.innerHTML=TABS.map(([k,l])=>`<button class="tab" type="button" data-cat="${k}" aria-pressed="${k===""}">${l}<span>${k?items.filter(s=>s.cat.includes(k)).length:items.length}</span></button>`).join("");
   tabs.addEventListener("click",e=>{const b=e.target.closest(".tab"); if(!b) return; state.cat=b.dataset.cat;
