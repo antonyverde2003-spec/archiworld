@@ -1,4 +1,4 @@
-<title>ArchiWorld</title>
+<html lang="en"><title>ArchiWorld · Internship tracker</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: un foglio di calcolo e basta. Barra filtri sopra, griglia con lettere di colonna e numeri di riga.
@@ -73,18 +73,18 @@ tr.detail dd{margin:0}
 </style>
 
 <div class="top">
-  <h1>ArchiWorld · Stage tracker 2027</h1>
+  <h1>ArchiWorld · Internship tracker 2027</h1>
   <span class="meta" id="meta"></span>
   <button type="button" class="theme" id="theme"></button>
 </div>
 
-<div class="tabs" id="tabs" role="toolbar" aria-label="Categoria"></div>
+<div class="tabs" id="tabs" role="toolbar" aria-label="Category"></div>
 <div class="bar">
-  <label for="q">Cerca <input id="q" type="search" placeholder="studio, città, Rhino…"></label>
-  <label for="f-stato">Stato <select id="f-stato"><option value="">Tutti</option><option value="open">Aperti ora</option><option value="soon">In arrivo (120 gg)</option><option value="rolling">Rolling (valutate man mano)</option><option value="roll">Per posizione / via università</option><option value="spont">Candidature spontanee</option><option value="closed">Chiusi</option></select></label>
-  <label for="f-offerta">Offerta <select id="f-offerta"><option value="">Tutte</option><option value="bando">Bando con date</option><option value="annuncio">Annuncio di stage</option><option value="spontanea">Candidatura spontanea</option><option value="universita">Via università</option></select></label>
-  <label for="f-paese">Paese <select id="f-paese"><option value="">Tutti</option></select></label>
-  <label for="f-paga">Paga <select id="f-paga"><option value="">Tutte</option><option value="retribuito">Retribuito</option><option value="rimborso">Rimborsi</option><option value="variabile">Variabile</option><option value="non reperito">Non reperita</option></select></label>
+  <label for="q">Search <input id="q" type="search" placeholder="studio, city, Rhino…"></label>
+  <label for="f-stato">Status <select id="f-stato"><option value="">All</option><option value="open">Open now</option><option value="soon">Opening soon (120 days)</option><option value="rolling">Rolling</option><option value="roll">Per opening / via university</option><option value="spont">Speculative applications</option><option value="closed">Closed</option></select></label>
+  <label for="f-offerta">Type <select id="f-offerta"><option value="">All</option><option value="bando">Programme with dates</option><option value="annuncio">Internship posting</option><option value="spontanea">Speculative (send CV)</option><option value="universita">Via university</option></select></label>
+  <label for="f-paese">Country <select id="f-paese"><option value="">All</option></select></label>
+  <label for="f-paga">Pay <select id="f-paga"><option value="">All</option><option value="retribuito">Paid</option><option value="rimborso">Expenses only</option><option value="variabile">Varies</option><option value="non reperito">Not found</option></select></label>
   <span class="count" id="count"></span>
 </div>
 
@@ -92,7 +92,7 @@ tr.detail dd{margin:0}
   <table>
     <thead>
       <tr class="letters"><th class="rn"></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th><th>I</th><th>J</th><th>K</th><th>L</th><th>M</th></tr>
-      <tr class="names"><th class="rn"></th><th>Organizzazione</th><th>Programma</th><th>Offerta</th><th>Tipo</th><th>Città</th><th>Paese</th><th>Stato</th><th>Scadenza</th><th>Prossima apertura</th><th>Periodo stage</th><th>Durata</th><th>Paga</th><th>Link</th></tr>
+      <tr class="names"><th class="rn"></th><th>Organisation</th><th>Programme</th><th>Type</th><th>Field</th><th>City</th><th>Country</th><th>Status</th><th>Deadline</th><th>Next opening</th><th>Internship dates</th><th>Length</th><th>Pay</th><th>Link</th></tr>
     </thead>
     <tbody id="rows"></tbody>
   </table>
@@ -101,43 +101,44 @@ tr.detail dd{margin:0}
   <table>
     <thead>
       <tr class="letters"><th class="rn"></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
-      <tr class="names"><th class="rn"></th><th>Organizzazione</th><th>Annuncio</th><th>Sede</th><th>Pubblicato qui</th><th>Link</th></tr>
+      <tr class="names"><th class="rn"></th><th>Organisation</th><th>Posting</th><th>Location</th><th>Listed here</th><th>Link</th></tr>
     </thead>
     <tbody id="rows-ann"></tbody>
   </table>
 </div>
-<div class="sheettabs" role="toolbar" aria-label="Fogli">
-  <button type="button" class="stab" data-sheet="prog" aria-pressed="true">Programmi</button>
-  <button type="button" class="stab" data-sheet="ann" aria-pressed="false">Annunci del bot <span id="n-ann"></span></button>
+<div class="sheettabs" role="toolbar" aria-label="Sheets">
+  <button type="button" class="stab" data-sheet="prog" aria-pressed="true">Programmes</button>
+  <button type="button" class="stab" data-sheet="ann" aria-pressed="false">Bot postings <span id="n-ann"></span></button>
 </div>
 <p class="foot" id="foot"></p>
 
 <script>
 const DATA = /*DATA*/;
-const MESI=["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
-const TABS=[["","Tutti"],["architettura","Architettura"],["ingegneria","Ingegneria"],["design","Design"],["museo","Musei"]];
+const MESI=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const TABS=[["","All"],["architettura","Architecture"],["ingegneria","Engineering"],["design","Design"],["museo","Museums"]];
 const today=new Date(); today.setHours(0,0,0,0);
 const pd=s=>{ if(!s) return null; const p=s.split("-").map(Number); return new Date(p[0],(p[1]||1)-1,p[2]||1); };
 const fmt=(d,m)=> m ? MESI[d.getMonth()]+" "+d.getFullYear() : String(d.getDate()).padStart(2,"0")+" "+MESI[d.getMonth()]+" "+String(d.getFullYear()).slice(2);
 const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const v=t=>(!t||t==="non reperito")?'<span class="nr">—</span>':esc(t);
 
-const OFF={bando:"Bando",annuncio:"Annuncio",spontanea:"Spontanea",universita:"Università"};
+const OFF={bando:"Programme",annuncio:"Posting",spontanea:"Speculative",universita:"University"};
+const CAT={architettura:"architecture",ingegneria:"engineering",design:"design",museo:"museum"};
 function status(s){
   const a=pd(s.apre), c=pd(s.chiude);
   // Mandare CV e portfolio "per vedere" non è un'offerta aperta: non conta tra gli aperti.
-  if(s.offerta==="spontanea") return {k:"spont",label:(a&&a<=today&&c&&c>=today)?"Spontanea · finestra fino al "+fmt(c):"Candidatura spontanea",sort:5300};
-  if(s.offerta==="universita") return {k:"roll",label:"Via università",sort:5200};
+  if(s.offerta==="spontanea") return {k:"spont",label:(a&&a<=today&&c&&c>=today)?"Speculative · window until "+fmt(c):"Speculative application",sort:5300};
+  if(s.offerta==="universita") return {k:"roll",label:"Via university",sort:5200};
   if((s.attivo && (!c||c>=today)) || (a && a<=today && c && c>=today)){
-    return {k:"open",label:c?"Aperto · "+Math.round((c-today)/864e5)+" gg":"Aperto",sort:c?(c-today)/864e5:400};
+    return {k:"open",label:c?"Open · "+Math.round((c-today)/864e5)+" days":"Open",sort:c?(c-today)/864e5:400};
   }
-  if(a && a>today) return {k:"soon",label:"Apre "+fmt(a,1),sort:(a-today)/864e5};
+  if(a && a>today) return {k:"soon",label:"Opens "+fmt(a,1),sort:(a-today)/864e5};
   if(s.prossimo){ const p=pd(s.prossimo.mese), g=(p-today)/864e5;
-    return g<=120 ? {k:"soon",label:"In arrivo",sort:500+g} : {k:"closed",label:"Chiuso",sort:1000+g}; }
-  if(s.modalita==="rolling") return {k:"rolling",label:"Rolling · sempre aperto",sort:4900};
-  if(s.modalita==="posizione") return {k:"roll",label:"Per posizione",sort:5100};
-  if(s.modalita==="universita") return {k:"roll",label:"Via università",sort:5200};
-  return {k:"closed",label:"Chiuso",sort:6000};
+    return g<=120 ? {k:"soon",label:"Opening soon",sort:500+g} : {k:"closed",label:"Closed",sort:1000+g}; }
+  if(s.modalita==="rolling") return {k:"rolling",label:"Rolling",sort:4900};
+  if(s.modalita==="posizione") return {k:"roll",label:"Per opening",sort:5100};
+  if(s.modalita==="universita") return {k:"roll",label:"Via university",sort:5200};
+  return {k:"closed",label:"Closed",sort:6000};
 }
 
 const items=DATA.stage.map(s=>({...s,st:status(s)}));
@@ -145,23 +146,23 @@ const state={cat:"",q:"",stato:"",paese:"",paga:"",open:null};
 
 function rowHTML(s,i){
   const c=pd(s.chiude);
-  const scad = c ? fmt(c)+(c<today?' <span class="est">(passata)</span>':"") : '<span class="nr">—</span>';
-  const pros = s.prossimo ? esc(fmt(pd(s.prossimo.mese),1))+(s.prossimo.stima?' <span class="est">stima</span>':"") : '<span class="nr">—</span>';
+  const scad = c ? fmt(c)+(c<today?' <span class="est">(passed)</span>':"") : '<span class="nr">—</span>';
+  const pros = s.prossimo ? esc(fmt(pd(s.prossimo.mese),1))+(s.prossimo.stima?' <span class="est">estimate</span>':"") : '<span class="nr">—</span>';
   const cls = s.st.k==="open"?"open-row":s.st.k==="soon"?"soon-row":s.st.k==="rolling"?"rolling-row":"";
   let h=`<tr class="${cls}" data-id="${s.id}" tabindex="0" aria-expanded="${state.open===s.id}">
     <td class="rn">${i+1}</td><td class="org">${esc(s.org)}</td><td class="wrap">${esc(s.programma)}</td><td class="off off-${s.offerta}">${OFF[s.offerta]}</td>
-    <td>${s.cat.join(", ")}</td><td>${esc(s.citta)}</td><td>${esc(s.paese)}</td>
+    <td>${s.cat.map(c=>CAT[c]||c).join(", ")}</td><td>${esc(s.citta)}</td><td>${esc(s.paese)}</td>
     <td class="st">${esc(s.st.label)}</td><td>${scad}</td><td>${pros}</td>
     <td class="wrap">${v(s.periodo)}</td><td>${v(s.durata)}</td><td class="wrap">${v(s.paga)}</td>
-    <td><a href="${esc(s.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">apri ↗</a></td></tr>`;
+    <td><a href="${esc(s.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">open ↗</a></td></tr>`;
   if(state.open===s.id){
     h+=`<tr class="detail"><td class="rn"></td><td colspan="13"><dl>
-      <div><dt>Requisiti</dt><dd>${v(s.requisiti)}</dd></div>
-      <div><dt>Come candidarsi</dt><dd>${v(s.candidatura)}</dd></div>
-      <div><dt>Costi</dt><dd>${v(s.costi)}</dd></div>
-      <div><dt>Prossimo ciclo</dt><dd>${s.prossimo?esc(s.prossimo.testo):'<span class="nr">non reperito</span>'}</dd></div>
+      <div><dt>Requirements</dt><dd>${v(s.requisiti)}</dd></div>
+      <div><dt>How to apply</dt><dd>${v(s.candidatura)}</dd></div>
+      <div><dt>Costs</dt><dd>${v(s.costi)}</dd></div>
+      <div><dt>Next cycle</dt><dd>${s.prossimo?esc(s.prossimo.testo):'<span class="nr">not found</span>'}</dd></div>
       <div><dt>Note</dt><dd>${v(s.note)}</dd></div>
-      <div><dt>Fonte</dt><dd>${esc(s.fonte)}</dd></div>
+      <div><dt>Source</dt><dd>${esc(s.fonte)}</dd></div>
     </dl></td></tr>`;
   }
   return h;
@@ -178,9 +179,9 @@ function render(){
     if(q && ![s.org,s.programma,s.citta,s.paese,s.requisiti,s.note,s.cat.join(" ")].join(" ").toLowerCase().includes(q)) return false;
     return true;
   }).sort((a,b)=>(a.st.sort-b.st.sort)||a.org.localeCompare(b.org));
-  document.getElementById("count").textContent=rows.length+" righe";
+  document.getElementById("count").textContent=rows.length+" rows";
   document.getElementById("rows").innerHTML = rows.length ? rows.map(rowHTML).join("")
-    : '<tr><td class="rn"></td><td colspan="13" class="empty">Nessuna riga con questi filtri.</td></tr>';
+    : '<tr><td class="rn"></td><td colspan="13" class="empty">No rows match these filters.</td></tr>';
 }
 
 // Giorno / notte: parte dal tema del telefono, il pulsante lo cambia e se lo ricorda.
@@ -188,7 +189,7 @@ function initTheme(){
   const btn=document.getElementById("theme"), root=document.documentElement;
   let saved=null; try{saved=localStorage.getItem("aw-theme");}catch(e){}
   const dark=()=> root.dataset.theme ? root.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  const paint=()=>{btn.textContent=dark()?"☀ Giorno":"☾ Notte"; btn.setAttribute("aria-label",dark()?"Passa al tema chiaro":"Passa al tema scuro");};
+  const paint=()=>{btn.textContent=dark()?"☀ Day":"☾ Night"; btn.setAttribute("aria-label",dark()?"Switch to light theme":"Switch to dark theme");};
   if(saved) root.dataset.theme=saved;
   btn.addEventListener("click",()=>{const t=dark()?"light":"dark"; root.dataset.theme=t; try{localStorage.setItem("aw-theme",t);}catch(e){} paint();});
   paint();
@@ -214,8 +215,8 @@ function init(){
   document.getElementById("n-ann").textContent="("+ann.length+")";
   document.getElementById("rows-ann").innerHTML = ann.length ? ann.map((a,i)=>`<tr><td class="rn">${i+1}</td>
     <td class="org">${esc(a.org)}</td><td class="wrap">${esc(a.titolo)}</td><td>${v(a.sede)}</td>
-    <td>${fmt(new Date(a.visibile_dal))}</td><td><a href="${esc(a.link)}" target="_blank" rel="noopener">apri ↗</a></td></tr>`).join("")
-    : '<tr><td class="rn"></td><td colspan="5" class="empty">Nessun annuncio pubblicato ancora: il bot pubblica ogni giorno alle 9:00.</td></tr>';
+    <td>${fmt(new Date(a.visibile_dal))}</td><td><a href="${esc(a.link)}" target="_blank" rel="noopener">open ↗</a></td></tr>`).join("")
+    : '<tr><td class="rn"></td><td colspan="5" class="empty">No postings yet: the bot publishes every day at 9:00 (Paris time).</td></tr>';
   document.querySelector(".sheettabs").addEventListener("click",e=>{const b=e.target.closest(".stab"); if(!b) return;
     const ann=b.dataset.sheet==="ann";
     document.querySelectorAll(".stab").forEach(x=>x.setAttribute("aria-pressed",x===b));
@@ -223,8 +224,8 @@ function init(){
     document.querySelector(".tabs").hidden=ann; document.querySelector(".bar").hidden=ann;});
   const vd=pd(DATA.verificato_il);
   const nOpen=items.filter(s=>s.st.k==="open").length, nSoon=items.filter(s=>s.st.k==="soon").length;
-  document.getElementById("meta").innerHTML=`<b>${items.length}</b> programmi · <b>${nOpen}</b> aperti ora · <b>${nSoon}</b> in arrivo · verificati il ${fmt(vd)}`;
-  document.getElementById("foot").textContent="Clicca una riga per requisiti e modalità di candidatura. “stima” = data dedotta dal ciclo precedente. “—” = dato non reperito, non inventato. Il link porta sempre alla fonte.";
+  document.getElementById("meta").innerHTML=`<b>${items.length}</b> programmes · <b>${nOpen}</b> open now · <b>${nSoon}</b> opening soon · checked ${fmt(vd)}`;
+  document.getElementById("foot").textContent="Click a row for requirements and how to apply. “estimate” = date inferred from the previous cycle. “—” = not found (never made up). Links always go to the official source.";
   render();
 }
 init();
