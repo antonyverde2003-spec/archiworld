@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}   # pulsante "Run workflow" per lanciarlo a mano
   push:                   # modifiche al sito: ripubblica e basta (niente giro del bot, niente Telegram)
     branches: [main]
-    paths: [template.html, build.py, data/stage.json]
+    paths: [template.html, build.py, data/stage.json, .github/workflows/bot.yml]
 
 permissions:
   contents: write   # per salvare dati e rapporti nel repository
@@ -28,9 +28,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -57,12 +57,12 @@ jobs:
           mkdir -p _site
           cp index.html stage.xlsx _site/
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       # Il sito è già pubblicato ma tiene nascosti gli stage nuovi fino alle 09:00 di Parigi.
       # Qui il job aspetta le 09:00:00 e manda il messaggio nello stesso istante in cui compaiono sul sito.
