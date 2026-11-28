@@ -85,6 +85,18 @@ def get(url, tentativi=2):
             time.sleep(3)
 
 
+def segna_errore(errori, url, t0):
+    """Conta i giorni diversi di fila in cui una fonte non risponde (non i giri)."""
+    oggi = t0.date().isoformat()
+    e = errori.get(url)
+    if not isinstance(e, dict):  # formato vecchio: solo un numero
+        e = {"giorni": 0, "ultimo": None}
+    if e["ultimo"] != oggi:
+        e = {"giorni": e["giorni"] + 1, "ultimo": oggi}
+    errori[url] = e
+    return e["giorni"]
+
+
 # ---------- lettori dei portali ----------
 
 def leggi_personio(url):
@@ -176,8 +188,8 @@ def main():
             lista = [a for a in LETTORI[f["tipo"]](f["url"]) if e_stage(a)]
             errori.pop(f["url"], None)
         except Exception as e:  # noqa: BLE001 — un sito giù non deve fermare gli altri
-            errori[f["url"]] = errori.get(f["url"], 0) + 1
-            falliti.append((f["org"], f["url"], str(e)[:120], errori[f["url"]]))
+            n = segna_errore(errori, f["url"], t0)
+            falliti.append((f["org"], f["url"], str(e)[:120], n))
             visti.update(k for k in noti if k[0] == f["stage_id"])  # non cancellare per un errore
             continue
         for a in lista:
@@ -212,8 +224,8 @@ def main():
                                "parole_stage": len(PAROLE_STAGE.findall(testo))}
                 errori.pop(url, None)
             except Exception as e:  # noqa: BLE001
-                errori[url] = errori.get(url, 0) + 1
-                falliti.append((s["org"], url, str(e)[:120], errori[url]))
+                n = segna_errore(errori, url, t0)
+                falliti.append((s["org"], url, str(e)[:120], n))
             time.sleep(PAUSA)
 
     annunci = {"aggiornato": t0.isoformat(timespec="minutes"),
