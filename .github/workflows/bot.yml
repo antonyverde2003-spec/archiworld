@@ -63,7 +63,9 @@ jobs:
       # Il sito è già pubblicato ma tiene nascosti gli stage nuovi fino alle 09:00 di Parigi.
       # Qui il job aspetta le 09:00:00 e manda il messaggio nello stesso istante in cui compaiono sul sito.
       # (Se il giro parte dopo le 9, per esempio lanciato a mano, manda subito.)
+      # Parte anche se la pubblicazione del sito fallisce (intoppi di GitHub Pages): la notifica non deve saltare.
       - name: Notifica Telegram alle 9:00
+        if: ${{ !cancelled() }}
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
