@@ -36,6 +36,12 @@
    "org": "IDEO",
    "tipo": "greenhouse",
    "url": "https://boards-api.greenhouse.io/v1/boards/ideo/jobs"
+  },
+  {
+   "stage_id": "cebra",
+   "org": "CEBRA",
+   "tipo": "teamtailor",
+   "url": "https://cebra.teamtailor.com/jobs.rss"
   }
  ],
  "salta": {
