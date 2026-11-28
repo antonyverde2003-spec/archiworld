@@ -3967,6 +3967,158 @@
    "ats": "pagina propria",
    "note": "Not open to direct applications.",
    "offerta": "universita"
+  },
+  {
+   "id": "shigeru-ban",
+   "org": "Shigeru Ban Architects",
+   "cat": [
+    "architettura"
+   ],
+   "citta": "Tokyo / Paris / New York",
+   "paese": "Japan",
+   "programma": "Internship programme (Tokyo, Paris and New York offices)",
+   "modalita": "rolling",
+   "apre": null,
+   "chiude": null,
+   "mesi_cand": [],
+   "mesi_stage": [],
+   "periodo": "All year, by availability",
+   "durata": "Tokyo about 3 months; Paris 2â€“6 months; New York min. 3 months",
+   "prossimo": null,
+   "paga_tipo": "non reperito",
+   "paga": "non reperito",
+   "costi": "non reperito",
+   "requisiti": "Tokyo: at least 2 years of architecture school. Paris: at least 3 years, excellent model making. New York: min. 3 months, work permit or visa if not a US citizen, physical and digital model making.",
+   "candidatura": "CV + single-file portfolio (PDF max 5 MB) + availability to internship-tokyo@shigerubanarchitects.com or internship-europe@shigerubanarchitects.com. No calls or visits.",
+   "url": "https://shigerubanarchitects.com/internship/",
+   "fonte": "official",
+   "ats": "email",
+   "note": "Official page: offices 'accepting applications from students'. Only successful candidates are contacted (about 2 weeks). Pay not stated.",
+   "offerta": "annuncio",
+   "attivo": true
+  },
+  {
+   "id": "getty-graduate",
+   "org": "Getty (Museum, Conservation Institute, Research Institute, Foundation)",
+   "cat": [
+    "museo"
+   ],
+   "citta": "Los Angeles",
+   "paese": "USA",
+   "programma": "Graduate Internships 2027â€“2028",
+   "modalita": "finestra",
+   "apre": null,
+   "chiude": "2026-11-03",
+   "mesi_cand": [
+    9,
+    10,
+    11
+   ],
+   "mesi_stage": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "periodo": "13 Sep 2027 â€“ 25 Aug 2028, full time",
+   "durata": "12 months",
+   "prossimo": {
+    "mese": "2027-11",
+    "stima": true,
+    "testo": "2028â€“2029 cycle: deadline expected early November 2027 (3 Nov in 2026)"
+   },
+   "paga_tipo": "retribuito",
+   "paga": "$52,500 for 12 months + $1,500 relocation + up to $3,000 research travel",
+   "costi": "Housing not provided; grant may be taxed",
+   "requisiti": "All nationalities. Enrolled in a relevant graduate programme (MA, PhD, conservation) or graduated on or after 1 Jan 2024. Foreign nationals need a J-1 visa.",
+   "candidatura": "Online (Fluxx portal): CV, 500-word statement, transcripts, two recommendation letters.",
+   "url": "https://www.getty.edu/projects/graduate-internships/",
+   "fonte": "official",
+   "ats": "Fluxx",
+   "note": "2027â€“2028 deadline passed. Placements in curatorial, conservation, education, research, digital, publications.",
+   "offerta": "bando"
+  },
+  {
+   "id": "philadelphia-museum",
+   "org": "Philadelphia Museum of Art",
+   "cat": [
+    "museo"
+   ],
+   "citta": "Philadelphia",
+   "paese": "USA",
+   "programma": "Museum Studies Internship Program (summer)",
+   "modalita": "finestra",
+   "apre": null,
+   "chiude": null,
+   "mesi_cand": [
+    1,
+    2
+   ],
+   "mesi_stage": [
+    6,
+    7
+   ],
+   "periodo": "2026 edition: 8 Jun â€“ 31 Jul",
+   "durata": "about 8 weeks",
+   "prossimo": {
+    "mese": "2027-02",
+    "stima": true,
+    "testo": "2026 deadline was 9 Feb 2026; 2027 dates not published"
+   },
+   "paga_tipo": "non reperito",
+   "paga": "non reperito",
+   "costi": "non reperito",
+   "requisiti": "non reperito",
+   "candidatura": "Online application (ApplyToJob) when the call is open.",
+   "url": "https://www.philamuseum.org/internships",
+   "fonte": "official (page: 'deadline has passed') + 2026 dates from NYU museum studies listing",
+   "ats": "ApplyToJob",
+   "note": "The programme was paused in 2023.",
+   "offerta": "bando"
+  },
+  {
+   "id": "brooklyn-museum",
+   "org": "Brooklyn Museum",
+   "cat": [
+    "museo"
+   ],
+   "citta": "New York",
+   "paese": "USA",
+   "programma": "Adult Internships (spring, summer, fall)",
+   "modalita": "finestra",
+   "apre": null,
+   "chiude": null,
+   "mesi_cand": [],
+   "mesi_stage": [
+    6,
+    7,
+    8
+   ],
+   "periodo": "Summer 2025 edition: 9 Jun â€“ 22 Aug",
+   "durata": "non reperito",
+   "prossimo": {
+    "mese": "2027-01",
+    "stima": true,
+    "testo": "Summer 2027 announced without dates; expected to open Januaryâ€“March 2027 (third-party guide). Spring 2027 closed 8 Nov 2026"
+   },
+   "paga_tipo": "non reperito",
+   "paga": "non reperito",
+   "costi": "non reperito",
+   "requisiti": "Undergraduate and graduate students eligible for academic credit.",
+   "candidatura": "Via the museum's internships page; questions to internships@brooklynmuseum.org.",
+   "url": "https://brooklynmuseum.org/careers/internships-fellowships/adult-internships",
+   "fonte": "third party (Extern guide); official page refuses automated checks",
+   "ats": "pagina propria",
+   "note": "Museum pages disagree on pay (one says unpaid with credit, another says only paid internships).",
+   "offerta": "bando"
   }
  ]
 }
