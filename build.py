@@ -68,7 +68,7 @@ def build_xlsx():
         r = ws.max_row
         # Stato e giorni: formule, cosi' il foglio si aggiorna da solo ogni giorno che lo apri.
         ws[f"I{r}"] = (f'=IF(Z{r}="spontanea","Candidatura spontanea",IF(Z{r}="universita","Via università",IF(H{r}<>"",IF(AND(OR(G{r}="",G{r}<=TODAY()),H{r}>=TODAY()),"Aperto","Chiuso"),'
-                       f'IF(F{r}="rolling","Sempre aperto",IF(F{r}="posizione","Per posizione",'
+                       f'IF(F{r}="rolling","Rolling",IF(F{r}="posizione","Per posizione",'
                        f'IF(F{r}="universita","Via università","Chiuso"))))))')
         ws[f"J{r}"] = f'=IF(AND(H{r}<>"",H{r}>=TODAY()),H{r}-TODAY(),"")'
         for col in "GH":
@@ -98,7 +98,7 @@ def build_xlsx():
         ("Come si legge", ""),
         ("Stato oggi", "Calcolato con TODAY(): si aggiorna da solo quando apri il file."),
         ("Modalità finestra", "Candidature con date fisse ogni anno (MoMA, ZHA, Heatherwick…)."),
-        ("Modalità rolling", "Candidatura spontanea sempre possibile."),
+        ("Rolling", "Candidature valutate man mano, senza una scadenza fissa: prima mandi, prima ti guardano."),
         ("Modalità posizione", "Escono annunci singoli durante l'anno."),
         ("Modalità universita", "Solo tramite il bando del proprio ateneo (es. Renzo Piano)."),
         ("Tipo di offerta", "bando = programma con date pubblicate · annuncio = posizione di stage pubblicata · "
