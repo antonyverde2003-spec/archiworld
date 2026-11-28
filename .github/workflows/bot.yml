@@ -20,7 +20,7 @@ concurrency:
 jobs:
   giro:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 240   # include l'attesa fino alle 9:00 (gratis: il repository è pubblico)
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -59,3 +59,12 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      # Il sito è già pubblicato ma tiene nascosti gli stage nuovi fino alle 09:00 di Parigi.
+      # Qui il job aspetta le 09:00:00 e manda il messaggio nello stesso istante in cui compaiono sul sito.
+      # (Se il giro parte dopo le 9, per esempio lanciato a mano, manda subito.)
+      - name: Notifica Telegram alle 9:00
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot/notifica.py --attendi
