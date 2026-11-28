@@ -1,0 +1,44 @@
+{
+ "nota": "Portali con elenco annunci pubblico. 'stage_id' collega al programma in data/stage.json. Le pagine di tutti gli altri programmi vengono controllate per cambiamenti.",
+ "feeds": [
+  {
+   "stage_id": "zha",
+   "org": "Zaha Hadid Architects",
+   "tipo": "personio",
+   "url": "https://zha.jobs.personio.com/xml?language=en"
+  },
+  {
+   "stage_id": "mvrdv",
+   "org": "MVRDV",
+   "tipo": "recruitee",
+   "url": "https://jobs.mvrdv.com/api/offers/"
+  },
+  {
+   "stage_id": "unstudio",
+   "org": "UNStudio",
+   "tipo": "recruitee",
+   "url": "https://unstudio.recruitee.com/api/offers/"
+  },
+  {
+   "stage_id": "heatherwick",
+   "org": "Heatherwick Studio",
+   "tipo": "teamtailor",
+   "url": "https://jobs.heatherwick.com/jobs.rss"
+  },
+  {
+   "stage_id": "sfmoma",
+   "org": "SFMOMA",
+   "tipo": "lever",
+   "url": "https://api.lever.co/v0/postings/sfmoma?mode=json"
+  },
+  {
+   "stage_id": "ideo",
+   "org": "IDEO",
+   "tipo": "greenhouse",
+   "url": "https://boards-api.greenhouse.io/v1/boards/ideo/jobs"
+  }
+ ],
+ "salta": {
+  "moma": "moma.org risponde 403 ai programmi automatici anche con curl: controllo a mano o col browser"
+ }
+}

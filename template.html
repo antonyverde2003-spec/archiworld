@@ -1,0 +1,216 @@
+<title>ArchiWorld</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: un foglio di calcolo e basta. Barra filtri sopra, griglia con lettere di colonna e numeri di riga.
+   Palette: Wada 259 (Lemon Yellow per "aperto", Helvetia Blue per link e intestazioni, Warm Gray per la griglia). */
+:root{
+  --bg:#ffffff; --fg:#1d1b1f; --muted:#5f5b52; --grid:#d9d6cc; --head:#f2f1ec; --head-strong:#e4e2d9;
+  --link:#194b91; --open:#f4da27; --open-fg:#1d1b1f; --soon:#e6eef8; --sel:#eef3fb;
+  --f:"Segoe UI",Arial,Helvetica,sans-serif; color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16181c;--fg:#ecebe6;--muted:#a7a59d;--grid:#33363d;--head:#1f2228;--head-strong:#2a2e35;
+  --link:#8fb3ec;--open:#f4da27;--open-fg:#1d1b1f;--soon:#1e2a3d;--sel:#1c2433;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16181c;--fg:#ecebe6;--muted:#a7a59d;--grid:#33363d;--head:#1f2228;--head-strong:#2a2e35;
+  --link:#8fb3ec;--open:#f4da27;--open-fg:#1d1b1f;--soon:#1e2a3d;--sel:#1c2433;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:13px/1.35 var(--f);
+  padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px));padding-block:12px 24px}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
+h1{font-size:18px;margin:0;font-weight:700}
+.meta{color:var(--muted);font-variant-numeric:tabular-nums}
+.meta b{color:var(--fg)}
+
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--grid)}
+.tab{font:600 13px var(--f);background:var(--head);color:var(--fg);border:1px solid var(--grid);border-bottom:0;margin-right:-1px;padding:6px 14px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--bg);color:var(--link);box-shadow:inset 0 2px 0 var(--link);position:relative;top:1px}
+.tab span{color:var(--muted);font-weight:400;margin-left:4px}
+
+.bar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 0}
+.bar label{color:var(--muted);font-size:12px;display:flex;align-items:center;gap:6px}
+.bar input,.bar select{font:13px var(--f);color:var(--fg);background:var(--bg);border:1px solid var(--grid);padding:4px 6px;border-radius:0}
+.bar input{width:min(260px,100%)}
+.bar .count{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+
+.sheet{overflow:auto;max-height:calc(100vh - 150px);border:1px solid var(--grid)}
+table{border-collapse:separate;border-spacing:0;width:max-content;min-width:100%;font-variant-numeric:tabular-nums}
+th,td{border-right:1px solid var(--grid);border-bottom:1px solid var(--grid);padding:3px 6px;text-align:left;vertical-align:top;white-space:nowrap}
+thead th{position:sticky;background:var(--head);z-index:2;font-weight:600}
+thead tr.letters th{top:0;height:20px;color:var(--muted);font-weight:400;text-align:center;font-size:11px;background:var(--head-strong)}
+thead tr.names th{top:20px}
+th.rn,td.rn{position:sticky;left:0;background:var(--head);color:var(--muted);text-align:right;min-width:34px;z-index:1;font-size:11px}
+thead th.rn{z-index:3}
+td.wrap{white-space:normal;min-width:180px;max-width:260px}
+td.org{font-weight:600;min-width:190px;max-width:240px;white-space:normal}
+tbody tr{cursor:pointer}
+tbody tr:hover td:not(.rn){background:var(--sel)}
+tr.open-row td.st{background:var(--open);color:var(--open-fg);font-weight:700}
+tr.soon-row td.st{background:var(--soon)}
+td.st{min-width:110px}
+td.off{font-weight:600}
+td.off-bando{color:var(--link)}
+td.off-spontanea,td.off-universita{color:var(--muted);font-weight:400;font-style:italic}
+.nr{color:var(--muted)}
+.est{color:var(--muted);font-size:11px}
+tr.detail td{background:var(--head);cursor:auto;white-space:normal}
+tr.detail dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 18px;margin:4px 0;max-width:1100px}
+tr.detail dt{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+tr.detail dd{margin:0}
+.empty{padding:24px;color:var(--muted)}
+.sheettabs{display:flex;gap:0;border:1px solid var(--grid);border-top:0;background:var(--head-strong);width:max-content;max-width:100%}
+.stab{font:13px var(--f);color:var(--fg);background:transparent;border:0;border-right:1px solid var(--grid);padding:5px 14px;cursor:pointer}
+.stab[aria-pressed="true"]{background:var(--bg);color:var(--link);font-weight:600;box-shadow:inset 0 -2px 0 var(--link)}
+.stab span{color:var(--muted);font-weight:400}
+.foot{color:var(--muted);margin-top:10px;max-width:90ch}
+@media (max-width:600px){.sheet{max-height:none}.bar .count{margin-left:0}}
+</style>
+
+<div class="top">
+  <h1>ArchiWorld · Stage tracker 2027</h1>
+  <span class="meta" id="meta"></span>
+</div>
+
+<div class="tabs" id="tabs" role="toolbar" aria-label="Categoria"></div>
+<div class="bar">
+  <label for="q">Cerca <input id="q" type="search" placeholder="studio, città, Rhino…"></label>
+  <label for="f-stato">Stato <select id="f-stato"><option value="">Tutti</option><option value="open">Aperti ora</option><option value="soon">In arrivo (120 gg)</option><option value="roll">Per posizione / via università</option><option value="spont">Candidature spontanee</option><option value="closed">Chiusi</option></select></label>
+  <label for="f-offerta">Offerta <select id="f-offerta"><option value="">Tutte</option><option value="bando">Bando con date</option><option value="annuncio">Annuncio di stage</option><option value="spontanea">Candidatura spontanea</option><option value="universita">Via università</option></select></label>
+  <label for="f-paese">Paese <select id="f-paese"><option value="">Tutti</option></select></label>
+  <label for="f-paga">Paga <select id="f-paga"><option value="">Tutte</option><option value="retribuito">Retribuito</option><option value="rimborso">Rimborsi</option><option value="variabile">Variabile</option><option value="non reperito">Non reperita</option></select></label>
+  <span class="count" id="count"></span>
+</div>
+
+<div class="sheet">
+  <table>
+    <thead>
+      <tr class="letters"><th class="rn"></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th><th>I</th><th>J</th><th>K</th><th>L</th><th>M</th></tr>
+      <tr class="names"><th class="rn"></th><th>Organizzazione</th><th>Programma</th><th>Offerta</th><th>Tipo</th><th>Città</th><th>Paese</th><th>Stato</th><th>Scadenza</th><th>Prossima apertura</th><th>Periodo stage</th><th>Durata</th><th>Paga</th><th>Link</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+<div class="sheet" id="sheet-ann" hidden>
+  <table>
+    <thead>
+      <tr class="letters"><th class="rn"></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
+      <tr class="names"><th class="rn"></th><th>Organizzazione</th><th>Annuncio</th><th>Sede</th><th>Pubblicato qui</th><th>Link</th></tr>
+    </thead>
+    <tbody id="rows-ann"></tbody>
+  </table>
+</div>
+<div class="sheettabs" role="toolbar" aria-label="Fogli">
+  <button type="button" class="stab" data-sheet="prog" aria-pressed="true">Programmi</button>
+  <button type="button" class="stab" data-sheet="ann" aria-pressed="false">Annunci del bot <span id="n-ann"></span></button>
+</div>
+<p class="foot" id="foot"></p>
+
+<script>
+const DATA = /*DATA*/;
+const MESI=["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
+const TABS=[["","Tutti"],["architettura","Architettura"],["ingegneria","Ingegneria"],["design","Design"],["museo","Musei"]];
+const today=new Date(); today.setHours(0,0,0,0);
+const pd=s=>{ if(!s) return null; const p=s.split("-").map(Number); return new Date(p[0],(p[1]||1)-1,p[2]||1); };
+const fmt=(d,m)=> m ? MESI[d.getMonth()]+" "+d.getFullYear() : String(d.getDate()).padStart(2,"0")+" "+MESI[d.getMonth()]+" "+String(d.getFullYear()).slice(2);
+const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const v=t=>(!t||t==="non reperito")?'<span class="nr">—</span>':esc(t);
+
+const OFF={bando:"Bando",annuncio:"Annuncio",spontanea:"Spontanea",universita:"Università"};
+function status(s){
+  const a=pd(s.apre), c=pd(s.chiude);
+  // Mandare CV e portfolio "per vedere" non è un'offerta aperta: non conta tra gli aperti.
+  if(s.offerta==="spontanea") return {k:"spont",label:(a&&a<=today&&c&&c>=today)?"Spontanea · finestra fino al "+fmt(c):"Candidatura spontanea",sort:5300};
+  if(s.offerta==="universita") return {k:"roll",label:"Via università",sort:5200};
+  if((s.attivo && (!c||c>=today)) || (a && a<=today && c && c>=today)){
+    return {k:"open",label:c?"Aperto · "+Math.round((c-today)/864e5)+" gg":"Aperto",sort:c?(c-today)/864e5:400};
+  }
+  if(a && a>today) return {k:"soon",label:"Apre "+fmt(a,1),sort:(a-today)/864e5};
+  if(s.prossimo){ const p=pd(s.prossimo.mese), g=(p-today)/864e5;
+    return g<=120 ? {k:"soon",label:"In arrivo",sort:500+g} : {k:"closed",label:"Chiuso",sort:1000+g}; }
+  if(s.modalita==="rolling") return {k:"roll",label:"Sempre aperto",sort:5000};
+  if(s.modalita==="posizione") return {k:"roll",label:"Per posizione",sort:5100};
+  if(s.modalita==="universita") return {k:"roll",label:"Via università",sort:5200};
+  return {k:"closed",label:"Chiuso",sort:6000};
+}
+
+const items=DATA.stage.map(s=>({...s,st:status(s)}));
+const state={cat:"",q:"",stato:"",paese:"",paga:"",open:null};
+
+function rowHTML(s,i){
+  const c=pd(s.chiude);
+  const scad = c ? fmt(c)+(c<today?' <span class="est">(passata)</span>':"") : '<span class="nr">—</span>';
+  const pros = s.prossimo ? esc(fmt(pd(s.prossimo.mese),1))+(s.prossimo.stima?' <span class="est">stima</span>':"") : '<span class="nr">—</span>';
+  const cls = s.st.k==="open"?"open-row":s.st.k==="soon"?"soon-row":"";
+  let h=`<tr class="${cls}" data-id="${s.id}" tabindex="0" aria-expanded="${state.open===s.id}">
+    <td class="rn">${i+1}</td><td class="org">${esc(s.org)}</td><td class="wrap">${esc(s.programma)}</td><td class="off off-${s.offerta}">${OFF[s.offerta]}</td>
+    <td>${s.cat.join(", ")}</td><td>${esc(s.citta)}</td><td>${esc(s.paese)}</td>
+    <td class="st">${esc(s.st.label)}</td><td>${scad}</td><td>${pros}</td>
+    <td class="wrap">${v(s.periodo)}</td><td>${v(s.durata)}</td><td class="wrap">${v(s.paga)}</td>
+    <td><a href="${esc(s.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">apri ↗</a></td></tr>`;
+  if(state.open===s.id){
+    h+=`<tr class="detail"><td class="rn"></td><td colspan="13"><dl>
+      <div><dt>Requisiti</dt><dd>${v(s.requisiti)}</dd></div>
+      <div><dt>Come candidarsi</dt><dd>${v(s.candidatura)}</dd></div>
+      <div><dt>Costi</dt><dd>${v(s.costi)}</dd></div>
+      <div><dt>Prossimo ciclo</dt><dd>${s.prossimo?esc(s.prossimo.testo):'<span class="nr">non reperito</span>'}</dd></div>
+      <div><dt>Note</dt><dd>${v(s.note)}</dd></div>
+      <div><dt>Fonte</dt><dd>${esc(s.fonte)}</dd></div>
+    </dl></td></tr>`;
+  }
+  return h;
+}
+
+function render(){
+  const q=state.q.trim().toLowerCase();
+  const rows=items.filter(s=>{
+    if(state.cat && !s.cat.includes(state.cat)) return false;
+    if(state.stato && s.st.k!==state.stato) return false;
+    if(state.paese && s.paese!==state.paese) return false;
+    if(state.paga && s.paga_tipo!==state.paga) return false;
+    if(state.offerta && s.offerta!==state.offerta) return false;
+    if(q && ![s.org,s.programma,s.citta,s.paese,s.requisiti,s.note,s.cat.join(" ")].join(" ").toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a,b)=>(a.st.sort-b.st.sort)||a.org.localeCompare(b.org));
+  document.getElementById("count").textContent=rows.length+" righe";
+  document.getElementById("rows").innerHTML = rows.length ? rows.map(rowHTML).join("")
+    : '<tr><td class="rn"></td><td colspan="13" class="empty">Nessuna riga con questi filtri.</td></tr>';
+}
+
+function init(){
+  const tabs=document.getElementById("tabs");
+  tabs.innerHTML=TABS.map(([k,l])=>`<button class="tab" type="button" data-cat="${k}" aria-pressed="${k===""}">${l}<span>${k?items.filter(s=>s.cat.includes(k)).length:items.length}</span></button>`).join("");
+  tabs.addEventListener("click",e=>{const b=e.target.closest(".tab"); if(!b) return; state.cat=b.dataset.cat;
+    tabs.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-pressed",x===b)); render();});
+  const paesi=[...new Set(items.map(s=>s.paese))].sort();
+  document.getElementById("f-paese").insertAdjacentHTML("beforeend",paesi.map(p=>`<option>${esc(p)}</option>`).join(""));
+  document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value;render();});
+  [["f-stato","stato"],["f-paese","paese"],["f-paga","paga"],["f-offerta","offerta"]].forEach(([id,k])=>document.getElementById(id).addEventListener("change",e=>{state[k]=e.target.value;render();}));
+  const tb=document.getElementById("rows");
+  const toggle=tr=>{const id=tr.dataset.id; if(!id) return; state.open=state.open===id?null:id; render(); tb.querySelector(`[data-id="${id}"]`)?.focus();};
+  tb.addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]"); if(tr) toggle(tr);});
+  tb.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("tr[data-id]")){e.preventDefault();toggle(e.target);}});
+  // Annunci del bot: compaiono solo dalle 09:00 (ora di Parigi) del giorno indicato in visibile_dal.
+  const ann=(DATA.annunci||[]).filter(a=>new Date(a.visibile_dal)<=new Date())
+    .sort((a,b)=>b.visibile_dal.localeCompare(a.visibile_dal)||a.org.localeCompare(b.org));
+  document.getElementById("n-ann").textContent="("+ann.length+")";
+  document.getElementById("rows-ann").innerHTML = ann.length ? ann.map((a,i)=>`<tr><td class="rn">${i+1}</td>
+    <td class="org">${esc(a.org)}</td><td class="wrap">${esc(a.titolo)}</td><td>${v(a.sede)}</td>
+    <td>${fmt(new Date(a.visibile_dal))}</td><td><a href="${esc(a.link)}" target="_blank" rel="noopener">apri ↗</a></td></tr>`).join("")
+    : '<tr><td class="rn"></td><td colspan="5" class="empty">Nessun annuncio pubblicato ancora: il bot pubblica ogni giorno alle 9:00.</td></tr>';
+  document.querySelector(".sheettabs").addEventListener("click",e=>{const b=e.target.closest(".stab"); if(!b) return;
+    const ann=b.dataset.sheet==="ann";
+    document.querySelectorAll(".stab").forEach(x=>x.setAttribute("aria-pressed",x===b));
+    document.querySelector(".sheet:not(#sheet-ann)").hidden=ann; document.getElementById("sheet-ann").hidden=!ann;
+    document.querySelector(".tabs").hidden=ann; document.querySelector(".bar").hidden=ann;});
+  const vd=pd(DATA.verificato_il);
+  const nOpen=items.filter(s=>s.st.k==="open").length, nSoon=items.filter(s=>s.st.k==="soon").length;
+  document.getElementById("meta").innerHTML=`<b>${items.length}</b> programmi · <b>${nOpen}</b> aperti ora · <b>${nSoon}</b> in arrivo · verificati il ${fmt(vd)}`;
+  document.getElementById("foot").textContent="Clicca una riga per requisiti e modalità di candidatura. “stima” = data dedotta dal ciclo precedente. “—” = dato non reperito, non inventato. Il link porta sempre alla fonte.";
+  render();
+}
+init();
+</script>
