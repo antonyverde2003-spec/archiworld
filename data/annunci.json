@@ -1,6 +1,28 @@
 {
- "aggiornato": "2026-11-28T14:46+01:00",
+ "aggiornato": "2026-11-29T14:52+01:00",
  "annunci": [
+  {
+   "fonte_id": "cebra",
+   "org": "CEBRA",
+   "id": "85f1029b-eba2-4480-a8df-0fe4926ff735",
+   "titolo": "Architectural Internship",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://cebra.teamtailor.com/jobs/8173734-architectural-internship",
+   "trovato_il": "2026-11-29T14:52+01:00",
+   "visibile_dal": "2026-11-30T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "cebra",
+   "org": "CEBRA",
+   "id": "0b9c4541-9bb9-4fd6-8509-e0dc68adceea",
+   "titolo": "Constructing Architect Intern",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://cebra.teamtailor.com/jobs/8220231-constructing-architect-intern",
+   "trovato_il": "2026-11-29T14:52+01:00",
+   "visibile_dal": "2026-11-30T09:00:00+01:00"
+  },
   {
    "fonte_id": "sfmoma",
    "org": "SFMOMA",
