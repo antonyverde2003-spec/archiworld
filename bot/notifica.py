@@ -67,10 +67,23 @@ def componi(oggi):
     return "\n".join(r)
 
 
+FILE_ULTIMA = ROOT / "bot" / "stato" / "notifica.json"
+FINESTRA_MIN = 15  # in modalità --attendi manda solo tra le 09:00 e le 09:15: mai a orari sbagliati
+
+
 def main():
     ora = datetime.now(PARIGI)
     if "--attendi" in sys.argv:
+        # GitHub può far partire i job programmati con ore di ritardo: in quel caso meglio saltare
+        # che mandare la notifica alle 18. Una sola notifica al giorno.
+        oggi = ora.date().isoformat()
+        if FILE_ULTIMA.exists() and json.loads(FILE_ULTIMA.read_text(encoding="utf-8")).get("ultima") == oggi:
+            print("notifica di oggi già inviata: niente da fare")
+            return
         nove = ora.replace(hour=9, minute=0, second=0, microsecond=0)
+        if ora > nove + timedelta(minutes=FINESTRA_MIN):
+            print(f"sono le {ora:%H:%M} di Parigi, fuori dalla finestra 09:00-09:{FINESTRA_MIN:02d}: non mando")
+            return
         if ora < nove:
             attesa = (nove - ora).total_seconds()
             print(f"aspetto {attesa / 60:.0f} minuti, fino alle 09:00 di Parigi")
@@ -90,6 +103,8 @@ def main():
         print("Telegram ha rifiutato il messaggio:", r.status_code, r.json().get("description", ""))
         sys.exit(1)
     print(f"inviato alle {datetime.now(PARIGI):%H:%M:%S} (Parigi)")
+    if "--attendi" in sys.argv:
+        FILE_ULTIMA.write_text(json.dumps({"ultima": ora.date().isoformat()}) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

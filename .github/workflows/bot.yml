@@ -1,11 +1,14 @@
 # Ogni mattina: il bot raccoglie, il sito si rigenera e si pubblica su GitHub Pages.
-# Il cron di GitHub è in UTC e può partire in ritardo: 05:00 UTC = 06:00 (inverno) o 07:00 (estate) a Parigi.
-# Non importa quando finisce: gli annunci nuovi compaiono sul sito alle 09:00 di Parigi (campo visibile_dal).
+# Il cron di GitHub è in UTC e NON è puntuale: a fine novembre è partito con 9-11 ore di ritardo.
+# Per questo gira due volte nella notte (minuti dispari, meno code) e non manda più Telegram:
+# la notifica delle 9:00 sta in notifica.yml. Gli annunci nuovi compaiono sul sito alle 09:00 di Parigi
+# (campo visibile_dal); se un giro arriva dopo le 9, finiscono nella notifica del giorno dopo.
 name: Bot stage ogni mattina
 
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "17 23 * * *"
+    - cron: "47 3 * * *"
   workflow_dispatch: {}   # pulsante "Run workflow" per lanciarlo a mano
   push:                   # modifiche al sito: ripubblica e basta (niente giro del bot, niente Telegram)
     branches: [main]
@@ -23,7 +26,7 @@ concurrency:
 jobs:
   giro:
     runs-on: ubuntu-latest
-    timeout-minutes: 240   # include l'attesa fino alle 9:00 (gratis: il repository è pubblico)
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -50,7 +53,7 @@ jobs:
           git config user.email "archiworld-bot@users.noreply.github.com"
           git add data bot/stato bot/rapporti index.html stage.xlsx
           git diff --cached --quiet || git commit -m "Giro del bot $(TZ=Europe/Paris date +'%d/%m/%Y %H:%M')"
-          git push
+          git pull -q --rebase && git push
 
       - name: Prepara il sito
         run: |
@@ -63,14 +66,3 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v5
-
-      # Il sito è già pubblicato ma tiene nascosti gli stage nuovi fino alle 09:00 di Parigi.
-      # Qui il job aspetta le 09:00:00 e manda il messaggio nello stesso istante in cui compaiono sul sito.
-      # (Se il giro parte dopo le 9, per esempio lanciato a mano, manda subito.)
-      # Parte anche se la pubblicazione del sito fallisce (intoppi di GitHub Pages): la notifica non deve saltare.
-      - name: Notifica Telegram alle 9:00
-        if: ${{ !cancelled() && github.event_name != 'push' }}
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python bot/notifica.py --attendi

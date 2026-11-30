@@ -1,0 +1,46 @@
+# Notifica Telegram alle 09:00 di Parigi, separata dal giro del bot.
+# Il cron di GitHub può partire con ore di ritardo: notifica.py manda SOLO tra le 09:00 e le 09:15
+# e una sola volta al giorno; fuori finestra salta, invece di mandare alle 18.
+# Per la puntualità vera: un servizio esterno (cron-job.org) lancia questo workflow alle 08:50
+# con workflow_dispatch, che parte in pochi secondi. I cron qui sotto sono solo riserve.
+name: Notifica Telegram 9:00
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "41 5 * * *"
+    - cron: "13 6 * * *"
+    - cron: "43 6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: notifica
+  cancel-in-progress: false
+
+jobs:
+  notifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Aspetta le 9:00 e manda
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          git pull -q --rebase
+          python bot/notifica.py --attendi
+      - name: Segna che oggi è stata mandata
+        run: |
+          git config user.name "archiworld-bot"
+          git config user.email "archiworld-bot@users.noreply.github.com"
+          git add bot/stato/notifica.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Notifica del $(TZ=Europe/Paris date +'%d/%m/%Y') inviata"
+          for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
