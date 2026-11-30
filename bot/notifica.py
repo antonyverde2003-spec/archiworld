@@ -21,7 +21,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 PARIGI = ZoneInfo("Europe/Paris")
-SITO = "https://antonyverde2003-spec.github.io/archiworld/"
+SITO = "https://archiworld.eu/"
 MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]
 
 
