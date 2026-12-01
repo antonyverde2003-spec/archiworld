@@ -42,9 +42,54 @@
    "org": "CEBRA",
    "tipo": "teamtailor",
    "url": "https://cebra.teamtailor.com/jobs.rss"
+  },
+  {
+   "stage_id": "ferrari",
+   "org": "Ferrari",
+   "tipo": "successfactors",
+   "includi": true,
+   "url": "https://jobs.ferrari.com/services/rss/job/?locale=en_US&keywords=(internship)"
+  },
+  {
+   "stage_id": "prada-group",
+   "org": "Prada Group",
+   "tipo": "successfactors",
+   "includi": "\\b(store design|store planning|architect\\w*|interior\\w*|construction|facilit\\w*)\\b",
+   "url": "https://jobs.pradagroup.com/services/rss/job/?locale=en_US&keywords=(intern)"
+  },
+  {
+   "stage_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "tipo": "successfactors",
+   "includi": true,
+   "url": "https://apply.mottmac.com/services/rss/job/?locale=en_US&keywords=(internship)"
+  },
+  {
+   "stage_id": "webuild",
+   "org": "Webuild",
+   "tipo": "successfactors",
+   "includi": true,
+   "url": "https://jobs.webuildgroup.com/services/rss/job/?locale=it_IT&keywords=(stage)"
+  },
+  {
+   "stage_id": "volvo-cars",
+   "org": "Volvo Cars",
+   "tipo": "successfactors",
+   "includi": true,
+   "url": "https://jobs.volvocars.com/services/rss/job/?locale=en_US&keywords=(internship)"
+  },
+  {
+   "stage_id": "lego",
+   "org": "LEGO Group",
+   "tipo": "workday",
+   "includi": true,
+   "url": "https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs#internship"
   }
  ],
  "salta": {
-  "moma": "moma.org risponde 403 ai programmi automatici anche con curl: controllo a mano o col browser"
+  "moma": "moma.org risponde 403 ai programmi automatici anche con curl: controllo a mano o col browser",
+  "ferrari-academies": "ferrari.com risponde 403 ai programmi automatici: controllo a mano",
+  "ducati": "ducati.com risponde 403 ai programmi automatici: controllo a mano",
+  "vitra-company": "vitra.com risponde 403 ai programmi automatici: controllo a mano"
  }
 }

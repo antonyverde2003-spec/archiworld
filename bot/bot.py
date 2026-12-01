@@ -147,12 +147,87 @@ def leggi_greenhouse(url):
     return out
 
 
+def leggi_successfactors(url):
+    """Portali SAP SuccessFactors (jobs.ferrari.com e simili): feed RSS pubblico di una ricerca.
+    url es. https://jobs.ferrari.com/services/rss/job/?locale=en_US&keywords=(internship)
+    Il titolo arriva come "Ruolo (Sede, PAESE)": la sede va nel suo campo."""
+    root = ET.fromstring(get(url).content)
+    out, visti = [], set()
+    for it in root.iter("item"):
+        link = (it.findtext("link") or "").split("?")[0]  # via i parametri di tracciamento del feed
+        m = re.search(r"/(\d{6,})/?$", link)
+        jid = m.group(1) if m else link
+        titolo = it.findtext("title") or ""
+        if titolo in visti:  # il feed ripete ogni annuncio (una copia per lingua, ID diversi)
+            continue
+        visti.add(titolo)
+        sm = re.match(r"^(.*)\s\(([^()]*)\)\s*$", titolo)
+        out.append({"id": jid, "titolo": sm.group(1) if sm else titolo, "sede": sm.group(2) if sm else "",
+                    "tipo_contratto": "", "link": link})
+    return out
+
+
+def leggi_workday(url):
+    """Portali Workday: API pubblica del sito carriere (la stessa che usa la pagina).
+    url es. https://dyson.wd3.myworkdayjobs.com/wday/cxs/dyson/Careers/jobs#intern
+    (dopo # il testo da cercare). Legge fino a 100 risultati."""
+    base, _, cerca = url.partition("#")
+    sito = base.split("/wday/cxs/")[0] + "/" + base.rstrip("/").split("/")[-2]
+    out, offset = [], 0
+    while offset < 100:
+        r = SESSION.post(base, json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": cerca or "intern"},
+                         timeout=TIMEOUT)
+        r.raise_for_status()
+        posts = r.json().get("jobPostings", [])
+        for p in posts:
+            path = p.get("externalPath", "")
+            out.append({"id": path.rsplit("_", 1)[-1] or path, "titolo": p.get("title", ""),
+                        "sede": p.get("locationsText", ""), "tipo_contratto": "", "link": sito + path})
+        if len(posts) < 20:
+            break
+        offset += 20
+        time.sleep(PAUSA)
+    return out
+
+
+def leggi_smartrecruiters(url):
+    """SmartRecruiters: API pubblica. url es. https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=intern"""
+    azienda = url.split("/companies/")[1].split("/")[0]
+    out = []
+    for p in get(url + ("&" if "?" in url else "?") + "limit=100").json().get("content", []):
+        loc = p.get("location") or {}
+        out.append({"id": str(p.get("id")), "titolo": p.get("name", ""),
+                    "sede": ", ".join(x for x in (loc.get("city"), loc.get("country", "").upper()) if x),
+                    "tipo_contratto": (p.get("typeOfEmployment") or {}).get("label", ""),
+                    "link": f"https://jobs.smartrecruiters.com/{azienda}/{p.get('id')}"})
+    return out
+
+
 LETTORI = {"personio": leggi_personio, "recruitee": leggi_recruitee, "teamtailor": leggi_teamtailor,
-           "lever": leggi_lever, "greenhouse": leggi_greenhouse}
+           "lever": leggi_lever, "greenhouse": leggi_greenhouse, "successfactors": leggi_successfactors,
+           "workday": leggi_workday, "smartrecruiters": leggi_smartrecruiters}
+
+# Nelle aziende grandi (auto, prodotto, moda) escono anche stage di contabilità, HR, vendite: fuori dal pubblico
+# di ArchiWorld. Per questi feed ("includi": true) si tengono solo gli stage con parole tecniche o di progetto;
+# "includi" può anche essere una regex propria (es. Prada: solo store design e architettura). "escludi" toglie il resto.
+INCLUDI_TECNICO = (r"\b(engineer\w*|ingegner\w*|design\w*|technolog\w*|technical|r&d|prototyp\w*|development|"
+                   r"cad|cae|cfd|aerodynam\w*|vehicle|chassis|powertrain|material\w*|mechanic\w*|mechatronic\w*|"
+                   r"structur\w*|architect\w*|interior\w*|exterior\w*|store planning|construction|facilit\w*|bim|"
+                   r"concept|model\w*|cmf|colou?r|industriali[sz]\w*|konstruktion|entwicklung|progett\w*|product)\b")
 
 
 def e_stage(a):
     return bool(PAROLE_STAGE.search(a["titolo"]) or PAROLE_STAGE.search(a.get("tipo_contratto", "")))
+
+
+def tieni(a, f):
+    if not e_stage(a):
+        return False
+    inc = f.get("includi")
+    if inc and not re.search(INCLUDI_TECNICO if inc is True else inc, a["titolo"], re.I):
+        return False
+    esc = f.get("escludi")
+    return not (esc and re.search(esc, a["titolo"], re.I))
 
 
 # ---------- controllo pagine ----------
@@ -185,7 +260,7 @@ def main():
     # 1. portali
     for f in feeds:
         try:
-            lista = [a for a in LETTORI[f["tipo"]](f["url"]) if e_stage(a)]
+            lista = [a for a in LETTORI[f["tipo"]](f["url"]) if tieni(a, f)]
             errori.pop(f["url"], None)
         except Exception as e:  # noqa: BLE001 — un sito giù non deve fermare gli altri
             n = segna_errore(errori, f["url"], t0)
