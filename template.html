@@ -63,6 +63,9 @@ tr.detail td{background:var(--head);cursor:auto;white-space:normal}
 tr.detail dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 18px;margin:4px 0;max-width:1100px}
 tr.detail dt{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 tr.detail dd{margin:0}
+tr.detail .go{grid-column:1/-1}
+tr.detail .go a{font-weight:700;word-break:break-all}
+tr.detail dd a{word-break:break-word}
 .empty{padding:24px;color:var(--muted)}
 .sheettabs{display:flex;gap:0;border:1px solid var(--grid);border-top:0;background:var(--head-strong);width:max-content;max-width:100%}
 .stab{font:13px var(--f);color:var(--fg);background:transparent;border:0;border-right:1px solid var(--grid);padding:5px 14px;cursor:pointer}
@@ -121,6 +124,16 @@ const pd=s=>{ if(!s) return null; const p=s.split("-").map(Number); return new D
 const fmt=(d,m)=> m ? MESI[d.getMonth()]+" "+d.getFullYear() : String(d.getDate()).padStart(2,"0")+" "+MESI[d.getMonth()]+" "+String(d.getFullYear()).slice(2);
 const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const v=t=>(!t||t==="non reperito")?'<span class="nr">—</span>':esc(t);
+// Ogni indirizzo scritto nel testo diventa un link cliccabile: URL, email e domini tipo careers.unesco.org.
+const LINK_RE=/(https?:\/\/[^\s<]+)|([\w.+-]+@[\w-]+(?:\.[\w-]+)+)|(\b(?:[a-z0-9-]+\.)+(?:com|org|net|eu|it|fr|de|nl|uk|dk|se|no|ch|es|jp|io|co|gov|edu|va|be|at|fi|hk|cn|ca|us|jobs|careers)\b(?:\/[^\s<,;)]*)?)/gi;
+const linky=t=>{
+  if(!t||t==="non reperito") return '<span class="nr">—</span>';
+  return esc(t).replace(LINK_RE,(m,url,mail,dom)=>{
+    const tail=(m.match(/[.,;:]+$/)||[""])[0], x=tail?m.slice(0,-tail.length):m;
+    const href=url?x:mail?"mailto:"+x:"https://"+x;
+    return `<a href="${href}" target="_blank" rel="noopener">${x}</a>${tail}`;
+  });
+};
 
 const OFF={bando:"Programme",annuncio:"Posting",spontanea:"Speculative",universita:"University"};
 const CAT={architettura:"architecture",ingegneria:"engineering",design:"design",museo:"museum"};
@@ -157,11 +170,12 @@ function rowHTML(s,i){
     <td><a href="${esc(s.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">open ↗</a></td></tr>`;
   if(state.open===s.id){
     h+=`<tr class="detail"><td class="rn"></td><td colspan="13"><dl>
-      <div><dt>Requirements</dt><dd>${v(s.requisiti)}</dd></div>
-      <div><dt>How to apply</dt><dd>${v(s.candidatura)}</dd></div>
-      <div><dt>Costs</dt><dd>${v(s.costi)}</dd></div>
-      <div><dt>Next cycle</dt><dd>${s.prossimo?esc(s.prossimo.testo):'<span class="nr">not found</span>'}</dd></div>
-      <div><dt>Note</dt><dd>${v(s.note)}</dd></div>
+      <div class="go"><dt>Official page</dt><dd><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></dd></div>
+      <div><dt>Requirements</dt><dd>${linky(s.requisiti)}</dd></div>
+      <div><dt>How to apply</dt><dd>${linky(s.candidatura)}</dd></div>
+      <div><dt>Costs</dt><dd>${linky(s.costi)}</dd></div>
+      <div><dt>Next cycle</dt><dd>${s.prossimo?linky(s.prossimo.testo):'<span class="nr">not found</span>'}</dd></div>
+      <div><dt>Note</dt><dd>${linky(s.note)}</dd></div>
       <div><dt>Source</dt><dd>${esc(s.fonte)}</dd></div>
     </dl></td></tr>`;
   }

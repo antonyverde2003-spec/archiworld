@@ -1122,10 +1122,10 @@
    "costi": "non reperito",
    "requisiti": "HBO or university.",
    "candidatura": "The institute's vacancies page.",
-   "url": "https://nieuweinstituut.nl/en/pages/vacature-stagiair-agentschap",
+   "url": "https://nieuweinstituut.nl/en/projects/over-ons/vacatures",
    "fonte": "official + magnet.me",
    "ats": "pagina propria",
-   "note": "Dutch national museum of architecture, design and digital culture.",
+   "note": "Dutch national museum of architecture, design and digital culture. Link updated on 01/12/2026 (the old page no longer worked).",
    "offerta": "annuncio"
   },
   {
@@ -1248,10 +1248,10 @@
    "costi": "non reperito",
    "requisiti": "University students (bachelor's, master's or postgraduate) enrolled until the end of the internship. Fluent Italian and English.",
    "candidatura": "Application on the Triennale jobs page.",
-   "url": "https://triennale.org/en/about/jobs/mediazione-culturale",
+   "url": "https://triennale.org/en/about/jobs",
    "fonte": "official + PoliMi",
    "ats": "università",
-   "note": "Applications open on 28/11/2026. Earlier data (International Exhibition 2025) came via Politecnico.",
+   "note": "Applications open on 28/11/2026. Earlier data (International Exhibition 2025) came via Politecnico. Link updated on 01/12/2026 (the old page no longer worked).",
    "offerta": "annuncio",
    "attivo": true
   },
@@ -3293,10 +3293,10 @@
    "costi": "non reperito",
    "requisiti": "Convention de stage; vary by posting.",
    "candidatura": "Postings on the Richemont careers portal and Wizbii.",
-   "url": "https://careers.richemont.com/",
+   "url": "https://careers.richemont.com/en/jobs/?keywords=fondation%20cartier",
    "fonte": "third party (Wizbii, Richemont postings 2026)",
    "ats": "Richemont (Workday)",
-   "note": "Recent offers had deadlines in July 2026 for a September start. The foundation moved to the Palais-Royal building by Jean Nouvel.",
+   "note": "Recent offers had deadlines in July 2026 for a September start. The foundation moved to the Palais-Royal building by Jean Nouvel. Link updated on 01/12/2026 (the old page no longer worked).",
    "offerta": "annuncio"
   },
   {
@@ -3524,11 +3524,11 @@
    "paga": "All internships paid; 2026 examples $25/h (Chicago), $27/h (San Francisco)",
    "costi": "non reperito",
    "requisiti": "Enrolled in an architecture or related degree; hand and CAD/BIM drafting; Revit preferred; résumé and portfolio.",
-   "candidatura": "HOK careers board: each studio posts its own role.",
-   "url": "https://jobs.silkroad.com/HOK/Careers",
+   "candidatura": "HOK careers board on Dayforce (linked from hok.com/people/careers): each studio posts its own role.",
+   "url": "https://jobs.dayforcehcm.com/en-US/hok/CANDIDATEPORTAL",
    "fonte": "third party (Extern guide, 2026 postings on Teal)",
-   "ats": "SilkRoad",
-   "note": "",
+   "ats": "Dayforce",
+   "note": "Link updated on 01/12/2026 (the old page no longer worked).",
    "offerta": "annuncio"
   },
   {
