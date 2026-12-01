@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T17:22+01:00",
+ "aggiornato": "2026-12-01T12:49+01:00",
  "annunci": [
   {
    "fonte_id": "cebra",
@@ -22,6 +22,127 @@
    "link": "https://cebra.teamtailor.com/jobs/8220231-constructing-architect-intern",
    "trovato_il": "2026-11-29T14:52+01:00",
    "visibile_dal": "2026-11-30T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "ferrari",
+   "org": "Ferrari",
+   "id": "1378094055",
+   "titolo": "After Sales Technical Assistance Acustic Internship (Maranello, Italy)",
+   "sede": "Maranello, IT",
+   "tipo_contratto": "",
+   "link": "https://jobs.ferrari.com/job/Maranello-After-Sales-Technical-Assistance-Acustic-Internship-%28Maranello%2C-Italy%29/1378094055/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "ferrari",
+   "org": "Ferrari",
+   "id": "1377288755",
+   "titolo": "BIW Tools-Machinery Engineering Technologist Internship (Maranello)",
+   "sede": "Maranello, IT",
+   "tipo_contratto": "",
+   "link": "https://jobs.ferrari.com/job/Maranello-BIW-Tools-Machinery-Engineering-Technologist-Internship-%28Maranello%29/1377288755/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "ferrari",
+   "org": "Ferrari",
+   "id": "1378862055",
+   "titolo": "Cost Engineering Analyst Internship (Maranello)",
+   "sede": "Maranello, IT",
+   "tipo_contratto": "",
+   "link": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Internship-%28Maranello%29/1378862055/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "ferrari",
+   "org": "Ferrari",
+   "id": "1377391055",
+   "titolo": "Prototype Material Planner Internship (Maranello)",
+   "sede": "Maranello, IT",
+   "tipo_contratto": "",
+   "link": "https://jobs.ferrari.com/job/Maranello-Prototype-Material-Planner-Internship-%28Maranello%29/1377391055/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1373597057",
+   "titolo": "Civil Engineering Internship - 2027",
+   "sede": "Jacksonville, FL, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Jacksonville-Civil-Engineering-Internship-2027-FL-32099/1373597057/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1371252557",
+   "titolo": "Geotechnical Engineering Internship - 2027",
+   "sede": "Los Angeles, CA, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Geotechnical-Engineering-Internship-2027-CA-90001/1371252557/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1373597257",
+   "titolo": "Structural Engineering Internship - 2027",
+   "sede": "Pensacola, FL, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Pensacola-Structural-Engineering-Internship-2027-FL-32501/1373597257/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1370852957",
+   "titolo": "Structural Engineering Internship - 2027",
+   "sede": "Los Angeles, CA, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Structural%C2%A0Engineering-Internship-2027-CA-90001/1370852957/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1371252957",
+   "titolo": "Tunnels Engineering Internship - 2027",
+   "sede": "Los Angeles, CA, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371252957/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1371251757",
+   "titolo": "Water Engineering Internship - 2027",
+   "sede": "Arlington, VA, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Arlington-Water-Engineering-Internship-2027-VA-22201/1371251757/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1371251857",
+   "titolo": "Water Engineering Internship- 2027",
+   "sede": "Linthicum Heights, MD, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Linthicum-Heights-Water-Engineering-Internship-2027-MD-21090/1371251857/",
+   "trovato_il": "2026-12-01T12:49+01:00",
+   "visibile_dal": "2026-12-02T09:00:00+01:00"
   },
   {
    "fonte_id": "sfmoma",
