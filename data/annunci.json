@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T22:59+01:00",
+ "aggiornato": "2026-12-02T19:14+01:00",
  "annunci": [
   {
    "fonte_id": "cebra",
@@ -59,6 +59,28 @@
   {
    "fonte_id": "ferrari",
    "org": "Ferrari",
+   "id": "1379425555",
+   "titolo": "Powertrain On Board Diagnostic & Regulation Internship (Maranello)",
+   "sede": "Maranello, IT",
+   "tipo_contratto": "",
+   "link": "https://jobs.ferrari.com/job/Maranello-Powertrain-On-Board-Diagnostic-&-Regulation-Internship-%28Maranello%29/1379425555/",
+   "trovato_il": "2026-12-02T19:14+01:00",
+   "visibile_dal": "2026-12-03T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "ferrari",
+   "org": "Ferrari",
+   "id": "1379425655",
+   "titolo": "Powertrain On Board Diagnostic & Regulation Internship (Maranello, Italy)",
+   "sede": "Maranello, IT",
+   "tipo_contratto": "",
+   "link": "https://jobs.ferrari.com/job/Maranello-Powertrain-On-Board-Diagnostic-&-Regulation-Internship-%28Maranello%2C-Italy%29/1379425655/",
+   "trovato_il": "2026-12-02T19:14+01:00",
+   "visibile_dal": "2026-12-03T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "ferrari",
+   "org": "Ferrari",
    "id": "1377391055",
    "titolo": "Prototype Material Planner Internship (Maranello)",
    "sede": "Maranello, IT",
@@ -92,22 +114,22 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
+   "id": "1371121257",
+   "titolo": "Mechanical Engineering Internship - 2027",
+   "sede": "Iselin, NJ, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Iselin-Mechanical-Engineering-Internship-2027-NJ-08830/1371121257/",
+   "trovato_il": "2026-12-02T19:14+01:00",
+   "visibile_dal": "2026-12-03T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
    "id": "1373597257",
    "titolo": "Structural Engineering Internship - 2027",
    "sede": "Pensacola, FL, US",
    "tipo_contratto": "",
    "link": "https://apply.mottmac.com/job/Pensacola-Structural-Engineering-Internship-2027-FL-32501/1373597257/",
-   "trovato_il": "2026-12-01T12:49+01:00",
-   "visibile_dal": "2026-12-02T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
-   "id": "1370852957",
-   "titolo": "Structural Engineering Internship - 2027",
-   "sede": "Los Angeles, CA, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Structural%C2%A0Engineering-Internship-2027-CA-90001/1370852957/",
    "trovato_il": "2026-12-01T12:49+01:00",
    "visibile_dal": "2026-12-02T09:00:00+01:00"
   },
