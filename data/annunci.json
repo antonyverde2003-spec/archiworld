@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T13:40+01:00",
+ "aggiornato": "2026-12-06T04:56+01:00",
  "annunci": [
   {
    "fonte_id": "cebra",
@@ -114,17 +114,6 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1370848557",
-   "titolo": "Civil Engineering Internship - 2027",
-   "sede": "Los Angeles, CA, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848557/",
-   "trovato_il": "2026-12-05T05:22+01:00",
-   "visibile_dal": "2026-12-05T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
    "id": "1370849357",
    "titolo": "Civil Engineering Internship - 2027",
    "sede": "The Woodlands, TX, US",
@@ -143,6 +132,17 @@
    "link": "https://apply.mottmac.com/job/Austin-Civil-Engineering-Internship-2027-TX-73301/1370849057/",
    "trovato_il": "2026-12-05T05:22+01:00",
    "visibile_dal": "2026-12-05T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1370848757",
+   "titolo": "Civil Engineering Internship - 2027",
+   "sede": "Los Angeles, CA, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848757/",
+   "trovato_il": "2026-12-06T04:56+01:00",
+   "visibile_dal": "2026-12-06T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
@@ -180,13 +180,13 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1371447657",
+   "id": "1371447057",
    "titolo": "Tunnels Engineering Internship - 2027",
    "sede": "Los Angeles, CA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447657/",
-   "trovato_il": "2026-12-05T05:22+01:00",
-   "visibile_dal": "2026-12-05T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447057/",
+   "trovato_il": "2026-12-06T04:56+01:00",
+   "visibile_dal": "2026-12-06T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
