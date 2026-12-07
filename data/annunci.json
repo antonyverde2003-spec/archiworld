@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T13:40+01:00",
+ "aggiornato": "2026-12-07T05:16+01:00",
  "annunci": [
   {
    "fonte_id": "cebra",
@@ -31,17 +31,6 @@
    "sede": "Maranello, IT",
    "tipo_contratto": "",
    "link": "https://jobs.ferrari.com/job/Maranello-After-Sales-Technical-Assistance-Acustic-Internship-%28Maranello%2C-Italy%29/1378094055/",
-   "trovato_il": "2026-12-01T12:49+01:00",
-   "visibile_dal": "2026-12-02T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "ferrari",
-   "org": "Ferrari",
-   "id": "1377288755",
-   "titolo": "BIW Tools-Machinery Engineering Technologist Internship (Maranello)",
-   "sede": "Maranello, IT",
-   "tipo_contratto": "",
-   "link": "https://jobs.ferrari.com/job/Maranello-BIW-Tools-Machinery-Engineering-Technologist-Internship-%28Maranello%29/1377288755/",
    "trovato_il": "2026-12-01T12:49+01:00",
    "visibile_dal": "2026-12-02T09:00:00+01:00"
   },
@@ -90,17 +79,6 @@
    "visibile_dal": "2026-12-03T09:00:00+01:00"
   },
   {
-   "fonte_id": "ferrari",
-   "org": "Ferrari",
-   "id": "1377391055",
-   "titolo": "Prototype Material Planner Internship (Maranello)",
-   "sede": "Maranello, IT",
-   "tipo_contratto": "",
-   "link": "https://jobs.ferrari.com/job/Maranello-Prototype-Material-Planner-Internship-%28Maranello%29/1377391055/",
-   "trovato_il": "2026-12-01T12:49+01:00",
-   "visibile_dal": "2026-12-02T09:00:00+01:00"
-  },
-  {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
    "id": "1370844557",
@@ -136,13 +114,13 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1370848757",
+   "id": "1370848557",
    "titolo": "Civil Engineering Internship - 2027",
    "sede": "Los Angeles, CA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848757/",
-   "trovato_il": "2026-12-06T04:56+01:00",
-   "visibile_dal": "2026-12-06T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848557/",
+   "trovato_il": "2026-12-07T05:16+01:00",
+   "visibile_dal": "2026-12-07T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
@@ -180,13 +158,13 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1371447057",
+   "id": "1371447657",
    "titolo": "Tunnels Engineering Internship - 2027",
    "sede": "Los Angeles, CA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447057/",
-   "trovato_il": "2026-12-06T04:56+01:00",
-   "visibile_dal": "2026-12-06T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447657/",
+   "trovato_il": "2026-12-07T05:16+01:00",
+   "visibile_dal": "2026-12-07T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
