@@ -20,8 +20,10 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 import requests
@@ -35,7 +37,8 @@ PARIGI = ZoneInfo("Europe/Paris")
 ORA_PUBBLICAZIONE = 9  # 09:00 Parigi
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ArchiWorld-stage-bot/0.1)"}
 TIMEOUT = 25
-PAUSA = 1.0  # secondi tra una richiesta e l'altra: gentili con i siti
+PAUSA = 1.0  # secondi tra una richiesta e l'altra allo stesso sito: gentili con i siti
+SITI_INSIEME = 12  # siti diversi letti in parallelo (con centinaia di pagine il giro in fila non finirebbe)
 
 PAROLE_STAGE = re.compile(
     r"\b(intern|interns|internship|internships|stage|stagiaire|stagiair|praktik\w*|tirocin\w*|"
@@ -241,6 +244,18 @@ def testo_pagina(html):
     return re.sub(r"\d{1,2}:\d{2}(:\d{2})?", "", testo)
 
 
+def leggi_sito(voci):
+    """Legge una dopo l'altra le pagine di uno stesso sito. Ritorna [(voce, testo, errore)]."""
+    out = []
+    for s in voci:
+        try:
+            out.append((s, testo_pagina(get(s["url"]).text), None))
+        except Exception as e:  # noqa: BLE001 — un sito giù non deve fermare gli altri
+            out.append((s, None, e))
+        time.sleep(PAUSA)
+    return out
+
+
 def main():
     solo_feed = "--solo-feed" in sys.argv
     t0 = adesso()
@@ -284,24 +299,26 @@ def main():
     # 2. pagine ufficiali
     if not solo_feed:
         feed_ids = {f["stage_id"] for f in feeds}
+        siti = {}
         for s in stage:
-            url = s["url"]
-            if s["id"] in feed_ids or s["id"] in salta or url.lower().endswith(".pdf"):
+            if s["id"] in feed_ids or s["id"] in salta or s["url"].lower().endswith(".pdf"):
                 continue
-            try:
-                r = get(url)
-                testo = testo_pagina(r.text)
-                h = hashlib.sha256(testo.encode()).hexdigest()
-                prima = pagine.get(url)
-                if prima and prima["hash"] != h:
-                    cambiate.append((s["org"], url))
-                pagine[url] = {"hash": h, "controllata": t0.isoformat(timespec="minutes"),
-                               "parole_stage": len(PAROLE_STAGE.findall(testo))}
-                errori.pop(url, None)
-            except Exception as e:  # noqa: BLE001
+            siti.setdefault(urlparse(s["url"]).netloc, []).append(s)
+        with ThreadPoolExecutor(SITI_INSIEME) as pool:
+            letti = [x for gruppo in pool.map(leggi_sito, siti.values()) for x in gruppo]
+        for s, testo, err in letti:
+            url = s["url"]
+            if err is not None:
                 n = segna_errore(errori, url, t0)
-                falliti.append((s["org"], url, str(e)[:120], n))
-            time.sleep(PAUSA)
+                falliti.append((s["org"], url, str(err)[:120], n))
+                continue
+            h = hashlib.sha256(testo.encode()).hexdigest()
+            prima = pagine.get(url)
+            if prima and prima["hash"] != h:
+                cambiate.append((s["org"], url))
+            pagine[url] = {"hash": h, "controllata": t0.isoformat(timespec="minutes"),
+                           "parole_stage": len(PAROLE_STAGE.findall(testo))}
+            errori.pop(url, None)
 
     annunci = {"aggiornato": t0.isoformat(timespec="minutes"),
                "annunci": sorted(noti.values(), key=lambda a: (a["org"], a["titolo"]))}

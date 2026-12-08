@@ -84,6 +84,77 @@
    "tipo": "workday",
    "includi": true,
    "url": "https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs#internship"
+  },
+  {
+   "stage_id": "egis",
+   "org": "Egis",
+   "tipo": "smartrecruiters",
+   "url": "https://api.smartrecruiters.com/v1/companies/EgisGroup/postings?q=stage",
+   "includi": "\\b(architect\\w*|urban\\w*|am[ée]nagement\\w*|paysag\\w*|b[âa]timents?|structures?|bim|conception|ouvrages? d.art|g[ée]nie civil|construction|fa[çc]ades?|patrimoine|bas carbone|durables?|design\\w*)\\b"
+  },
+  {
+   "stage_id": "artelia",
+   "org": "Artelia",
+   "tipo": "smartrecruiters",
+   "url": "https://api.smartrecruiters.com/v1/companies/Artelia/postings?q=stage",
+   "includi": "\\b(architect\\w*|urban\\w*|am[ée]nagement\\w*|paysag\\w*|b[âa]timents?|structures?|bim|conception|ouvrages? d.art|g[ée]nie civil|construction|fa[çc]ades?|patrimoine|bas carbone|durables?|design\\w*)\\b"
+  },
+  {
+   "stage_id": "drees-sommer",
+   "org": "Drees & Sommer",
+   "tipo": "smartrecruiters",
+   "url": "https://api.smartrecruiters.com/v1/companies/DreesSommerSE/postings?q=praktikum"
+  },
+  {
+   "stage_id": "eiffage",
+   "org": "Eiffage",
+   "tipo": "workday",
+   "url": "https://eiffage.wd3.myworkdayjobs.com/wday/cxs/eiffage/Eiffage_Careers/jobs#stage structure",
+   "includi": "\\b(architect\\w*|bim|conception|structures?|ouvrages? d.art|fa[çc]ades?|am[ée]nagement\\w*|bas carbone)\\b"
+  },
+  {
+   "stage_id": "phoenix-design",
+   "org": "Phoenix Design",
+   "tipo": "personio",
+   "url": "https://phoenix.jobs.personio.de/xml",
+   "includi": "design|ux"
+  },
+  {
+   "stage_id": "itten-brechbuehl",
+   "org": "Itten+Brechbühl",
+   "tipo": "teamtailor",
+   "url": "https://ittenbrechbuhl.teamtailor.com/jobs.rss"
+  },
+  {
+   "stage_id": "tenberke",
+   "org": "TenBerke",
+   "tipo": "greenhouse",
+   "url": "https://boards-api.greenhouse.io/v1/boards/tenberke/jobs"
+  },
+  {
+   "stage_id": "patriarche",
+   "org": "Patriarche",
+   "tipo": "teamtailor",
+   "url": "https://careers.patriarche.fr/jobs.rss"
+  },
+  {
+   "stage_id": "carpus",
+   "org": "carpus+partner",
+   "tipo": "personio",
+   "url": "https://carpus.jobs.personio.de/xml"
+  },
+  {
+   "stage_id": "elliott-wood",
+   "org": "Elliott Wood",
+   "tipo": "teamtailor",
+   "url": "https://careers.elliottwood.co.uk/jobs.rss"
+  },
+  {
+   "stage_id": "wsp-france",
+   "org": "WSP France",
+   "tipo": "teamtailor",
+   "url": "https://wspfrance.teamtailor.com/jobs.rss",
+   "includi": "\\b(architect\\w*|urban\\w*|am[ée]nagement\\w*|paysag\\w*|b[âa]timents?|structures?|bim|conception|ouvrages? d.art|g[ée]nie civil|construction|fa[çc]ades?|patrimoine|bas carbone|durables?|design\\w*)\\b"
   }
  ],
  "salta": {
