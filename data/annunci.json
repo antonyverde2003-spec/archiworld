@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T15:17+01:00",
+ "aggiornato": "2026-12-08T09:12+01:00",
  "annunci": [
   {
    "fonte_id": "cebra",
@@ -81,17 +81,6 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1370844557",
-   "titolo": "Architecture Internship - 2027",
-   "sede": "Los Angeles, CA, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Architecture-Internship-2027-CA-90001/1370844557/",
-   "trovato_il": "2026-12-05T05:22+01:00",
-   "visibile_dal": "2026-12-05T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
    "id": "1370849357",
    "titolo": "Civil Engineering Internship - 2027",
    "sede": "The Woodlands, TX, US",
@@ -114,57 +103,46 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1370848757",
+   "id": "1370848557",
    "titolo": "Civil Engineering Internship - 2027",
    "sede": "Los Angeles, CA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848757/",
-   "trovato_il": "2026-12-07T15:17+01:00",
-   "visibile_dal": "2026-12-08T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848557/",
+   "trovato_il": "2026-12-08T09:12+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1370843857",
-   "titolo": "Electrical Engineering Internship - 2027",
-   "sede": "The Woodlands, TX, US",
+   "id": "1379464757",
+   "titolo": "Structural Engineering Internship - 2027",
+   "sede": "Los Angeles, CA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/The-Woodlands-Electrical-Engineering-Internship-2027-TX-77380/1370843857/",
-   "trovato_il": "2026-12-05T05:22+01:00",
-   "visibile_dal": "2026-12-05T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Structural-Engineering-Internship-2027-CA-90001/1379464757/",
+   "trovato_il": "2026-12-08T09:12+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1371446757",
-   "titolo": "Environmental Engineering Internship - 2027",
-   "sede": "Austin, TX, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Austin-Environmental-Engineering-Internship-2027-TX-73301/1371446757/",
-   "trovato_il": "2026-12-03T04:13+01:00",
-   "visibile_dal": "2026-12-03T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
-   "id": "1371445657",
+   "id": "1379462457",
    "titolo": "Transportation Engineering Internship - 2027",
-   "sede": "Charleston, WV, US",
+   "sede": "Seattle, WA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Charleston-Transportation-Engineering-Internship-2027-WV-25301/1371445657/",
-   "trovato_il": "2026-12-03T04:13+01:00",
-   "visibile_dal": "2026-12-03T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Seattle-Transportation-Engineering-Internship-2027-WA-98101/1379462457/",
+   "trovato_il": "2026-12-08T09:12+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1371447057",
+   "id": "1371447657",
    "titolo": "Tunnels Engineering Internship - 2027",
    "sede": "Los Angeles, CA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447057/",
-   "trovato_il": "2026-12-07T15:17+01:00",
-   "visibile_dal": "2026-12-08T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447657/",
+   "trovato_il": "2026-12-08T09:12+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
