@@ -1,6 +1,149 @@
 {
- "aggiornato": "2026-12-08T09:12+01:00",
+ "aggiornato": "2026-12-08T15:56+01:00",
  "annunci": [
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000165767179",
+   "titolo": "STAGE de Fin d'études - Outils IA pour le bâtiment",
+   "sede": "Lyon, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000165767179",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000164250184",
+   "titolo": "STAGE de fin d'études - Ingénieure / Ingénieur Ouvrages d'art",
+   "sede": "Saint-Ouen-sur-Seine, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000164250184",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000160640689",
+   "titolo": "STAGE de fin d'études - Ingénieure/Ingénieur Génie Civil",
+   "sede": "Choisy-le-Roi, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000160640689",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000160637576",
+   "titolo": "STAGE de fin d'études - Ingénieure/Ingénieur Structure et Géotechnique",
+   "sede": "Choisy-le-Roi, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000160637576",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000165940219",
+   "titolo": "STAGE de fin d'études - Ingénieure/Ingénieur Structures",
+   "sede": "Choisy-le-Roi, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000165940219",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000165915327",
+   "titolo": "Stage - Conception Bas Carbone ",
+   "sede": "Balma, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000165915327",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000165057262",
+   "titolo": "Stage - Génie Electrique du Bâtiment",
+   "sede": "Saint-Ouen-sur-Seine, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000165057262",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000165939987",
+   "titolo": "Stage de Fin d'Etudes - Ingénieure/Ingénieur Ouvrages d'Art ",
+   "sede": "Saint-Herblain, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000165939987",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000160155790",
+   "titolo": "Stage de fin d'études - Ingénieure/Ingénieur Systèmes techniques bâtiments gares / Métro Ligne L15 Ouest/Sud du Grand Paris  Express",
+   "sede": "Nanterre, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000160155790",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000158548109",
+   "titolo": "Stage de fin d’études /césure - Concevoir et modéliser des bâtiments résilients et confortables en période de canicule",
+   "sede": "Saint-Ouen-sur-Seine, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000158548109",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000163475039",
+   "titolo": "Stage de fin d’études R&D - Construction durable : appliquée à la réglementation environnementale RE2020 et à la simulation énergétique",
+   "sede": "Limonest, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000163475039",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000163908834",
+   "titolo": "Stage de fin d’études – Ingénieur / Ingénieure en bâtiments durables - Matériaux biosourcés",
+   "sede": "Saint-Herblain, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000163908834",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000164789353",
+   "titolo": "Stage fin d'études - Ingénieure/ Ingénieur aménagements urbains",
+   "sede": "Marseille, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000164789353",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
   {
    "fonte_id": "cebra",
    "org": "CEBRA",
@@ -22,6 +165,160 @@
    "link": "https://cebra.teamtailor.com/jobs/8220231-constructing-architect-intern",
    "trovato_il": "2026-11-29T14:52+01:00",
    "visibile_dal": "2026-11-30T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "drees-sommer",
+   "org": "Drees & Sommer",
+   "id": "744000164532007",
+   "titolo": "Pflichtpraktikum/Freiwilliges Praktikum im Projektmanagement Hochbau (w/m/d)",
+   "sede": "Nürnberg, DE",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/DreesSommerSE/744000164532007",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "drees-sommer",
+   "org": "Drees & Sommer",
+   "id": "744000128406144",
+   "titolo": "Praktikant (w/m/d) Dekarbonisierung von Gebäuden und Portfolien",
+   "sede": "Stuttgart, DE",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/DreesSommerSE/744000128406144",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "drees-sommer",
+   "org": "Drees & Sommer",
+   "id": "744000132998509",
+   "titolo": "Praktikant/Werkstudent (w/m/d) Elektrotechnik, TGA oder Engineering Consulting",
+   "sede": "Schuttrange, LU",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/DreesSommerSE/744000132998509",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "drees-sommer",
+   "org": "Drees & Sommer",
+   "id": "744000132998004",
+   "titolo": "Praktikant/Werkstudent (w/m/d) Projektmanagement, Baumanagement, Infrastruktur oder Real Estate Consulting",
+   "sede": "Schuttrange, LU",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/DreesSommerSE/744000132998004",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "drees-sommer",
+   "org": "Drees & Sommer",
+   "id": "744000159566561",
+   "titolo": "Praktikum (w/m/d) Baumanagement / Bauleitung 80-100%",
+   "sede": "Zürich, CH",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/DreesSommerSE/744000159566561",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "drees-sommer",
+   "org": "Drees & Sommer",
+   "id": "744000161240819",
+   "titolo": "Praktikum (w/m/d) Baumanagement / Bauleitung 80-100% in Chur",
+   "sede": "Zürich, CH",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/DreesSommerSE/744000161240819",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000163191219",
+   "titolo": "Chargé(e) de mission Qualité Environnementale du Bâtiment - Stage (H/F)",
+   "sede": "Lyon, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000163191219",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000163680308",
+   "titolo": "Ingénieur Structure - Stage (H/F)",
+   "sede": "Montreuil, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000163680308",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000163238624",
+   "titolo": "Ingénieur(e) Qualité Environnementale du Bâtiment- Stage -  H/F",
+   "sede": "Sainte-Marie, RE",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000163238624",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000161258319",
+   "titolo": "Stage 2A - 3A - Ingénieur Développement IA Commercial - Structures et Ouvrages d'Art H/F",
+   "sede": "Guyancourt, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000161258319",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000162018289",
+   "titolo": "Stage BAC+5 - Aménagement Urbain & Transport de Surface – H/F",
+   "sede": "Saint-Avertin, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000162018289",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000162674179",
+   "titolo": "Stage Maitrise d'oeuvre travaux - Infrastructures et Aménagements Urbains - H/F",
+   "sede": "Balma, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000162674179",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000163276372",
+   "titolo": "Stage assistant Chef de Projet AMO BIM - H/F",
+   "sede": "Montreuil, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000163276372",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "egis",
+   "org": "Egis",
+   "id": "744000163160909",
+   "titolo": "Stagiaire Développement Durable H/F",
+   "sede": "Paris, FR",
+   "tipo_contratto": "Full-time",
+   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000163160909",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "ferrari",
@@ -77,6 +374,50 @@
    "link": "https://jobs.ferrari.com/job/Maranello-Powertrain-On-Board-Diagnostic-&-Regulation-Internship-%28Maranello%2C-Italy%29/1379425655/",
    "trovato_il": "2026-12-02T19:14+01:00",
    "visibile_dal": "2026-12-03T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "itten-brechbuehl",
+   "org": "Itten+Brechbühl",
+   "id": "3e3c0147-85c3-43ec-a4ff-d11fe10e93bb",
+   "titolo": "Praktikant:in Architektur - Entwurf mit CAD/BIM & AI",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://careers.ittenbrechbuehl.ch/jobs/8525069-praktikant-in-architektur-entwurf-mit-cad-bim-ai",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "itten-brechbuehl",
+   "org": "Itten+Brechbühl",
+   "id": "3ac2e630-d0d2-4e8c-a1a8-b49e11dd57a2",
+   "titolo": "Praktikant:in Entwurf 100%",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://careers.ittenbrechbuehl.ch/jobs/8241327-praktikant-in-entwurf-100",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "itten-brechbuehl",
+   "org": "Itten+Brechbühl",
+   "id": "f7535401-a6b6-44dc-8818-6e6bc880cdf1",
+   "titolo": "Stagiaire direction des travaux 100%",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://careers.ittenbrechbuehl.ch/jobs/8799950-stagiaire-direction-des-travaux-100",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "itten-brechbuehl",
+   "org": "Itten+Brechbühl",
+   "id": "3e82faba-46a8-4a46-ab88-d335e1d22140",
+   "titolo": "Stagiaire en Architecture 100% (f/h)",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://careers.ittenbrechbuehl.ch/jobs/1355232-stagiaire-en-architecture-100-f-h",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
@@ -156,6 +497,50 @@
    "visibile_dal": "2026-12-03T09:00:00+01:00"
   },
   {
+   "fonte_id": "phoenix-design",
+   "org": "Phoenix Design",
+   "id": "678548",
+   "titolo": "Industrial Design Intern - Shanghai",
+   "sede": "Shanghai",
+   "tipo_contratto": "Internship",
+   "link": "https://phoenix.jobs.personio.de/job/678548",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "phoenix-design",
+   "org": "Phoenix Design",
+   "id": "678505",
+   "titolo": "Internship (mandatory) Industrial Design (w/m/d), Stuttgart",
+   "sede": "Stuttgart",
+   "tipo_contratto": "Internship",
+   "link": "https://phoenix.jobs.personio.de/job/678505",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "phoenix-design",
+   "org": "Phoenix Design",
+   "id": "678496",
+   "titolo": "Internship (mandatory) UX/Strategy (w/m/d), Stuttgart",
+   "sede": "Stuttgart",
+   "tipo_contratto": "Internship",
+   "link": "https://phoenix.jobs.personio.de/job/678496",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "phoenix-design",
+   "org": "Phoenix Design",
+   "id": "1394624",
+   "titolo": "UXUI Research Intern - Shanghai",
+   "sede": "Shanghai",
+   "tipo_contratto": "Internship",
+   "link": "https://phoenix.jobs.personio.de/job/1394624",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
    "fonte_id": "sfmoma",
    "org": "SFMOMA",
    "id": "1f7fa3df-ef91-460c-a93d-9673565028a7",
@@ -176,6 +561,17 @@
    "link": "https://jobs.lever.co/sfmoma/be82a32a-59e0-4d42-9d94-2a13a08cdfff",
    "trovato_il": "2026-11-27T19:09+01:00",
    "visibile_dal": "2026-11-28T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "tenberke",
+   "org": "TenBerke",
+   "id": "7523494002",
+   "titolo": "Internship Talent Pool Submission ",
+   "sede": "New York",
+   "tipo_contratto": "",
+   "link": "https://job-boards.greenhouse.io/tenberke/jobs/7523494002",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "unstudio",
@@ -242,6 +638,28 @@
    "link": "https://unstudio.recruitee.com/o/product-design-internship-janfeb-2027",
    "trovato_il": "2026-11-27T19:09+01:00",
    "visibile_dal": "2026-11-28T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "wsp-france",
+   "org": "WSP France",
+   "id": "ec47d0b8-007d-433f-9f12-b2fe5b7af8b0",
+   "titolo": "Stage - Ingénieur(e) Structure H/F",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://wspfrance.teamtailor.com/jobs/8506648-stage-ingenieur-e-structure-h-f",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "wsp-france",
+   "org": "WSP France",
+   "id": "8bf4f9ce-4683-4ca2-ad22-8d884308342e",
+   "titolo": "Stage – Conception et aménagement d’infrastructures de transport (H/F)",
+   "sede": "",
+   "tipo_contratto": "",
+   "link": "https://wspfrance.teamtailor.com/jobs/8509803-stage-conception-et-amenagement-d-infrastructures-de-transport-h-f",
+   "trovato_il": "2026-12-08T15:56+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
   }
  ]
 }
