@@ -66,3 +66,11 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # A volte GitHub non trova subito il pacchetto appena caricato (3 volte su 6 l'8/12): si aspetta e si riprova.
+      - name: Aspetta prima di riprovare
+        if: ${{ steps.deploy.outcome == 'failure' }}
+        run: sleep 60
+      - name: Secondo tentativo di pubblicazione
+        if: ${{ steps.deploy.outcome == 'failure' }}
+        uses: actions/deploy-pages@v5
