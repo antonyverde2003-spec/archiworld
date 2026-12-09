@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T15:56+01:00",
+ "aggiornato": "2026-12-09T08:41+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -455,6 +455,17 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
+   "id": "1371446757",
+   "titolo": "Environmental Engineering Internship - 2027",
+   "sede": "Austin, TX, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Austin-Environmental-Engineering-Internship-2027-TX-73301/1371446757/",
+   "trovato_il": "2026-12-09T08:41+01:00",
+   "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
    "id": "1379464757",
    "titolo": "Structural Engineering Internship - 2027",
    "sede": "Los Angeles, CA, US",
@@ -477,24 +488,13 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1371447657",
+   "id": "1371447057",
    "titolo": "Tunnels Engineering Internship - 2027",
    "sede": "Los Angeles, CA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447657/",
-   "trovato_il": "2026-12-08T09:12+01:00",
+   "link": "https://apply.mottmac.com/job/Los-Angeles-Tunnels-Engineering-Internship-2027-CA-90001/1371447057/",
+   "trovato_il": "2026-12-09T08:41+01:00",
    "visibile_dal": "2026-12-09T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
-   "id": "1371446257",
-   "titolo": "Water Engineering Internship - 2027",
-   "sede": "Pittsburgh, PA, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Pittsburgh-Water-Engineering-Internship-2027-PA-15122/1371446257/",
-   "trovato_il": "2026-12-03T04:13+01:00",
-   "visibile_dal": "2026-12-03T09:00:00+01:00"
   },
   {
    "fonte_id": "phoenix-design",
