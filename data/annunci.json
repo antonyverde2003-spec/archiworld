@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T08:41+01:00",
+ "aggiornato": "2026-12-09T18:25+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -11,6 +11,17 @@
    "link": "https://jobs.smartrecruiters.com/Artelia/744000165767179",
    "trovato_il": "2026-12-08T15:56+01:00",
    "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "artelia",
+   "org": "Artelia",
+   "id": "744000166200769",
+   "titolo": "STAGE de fin d'études - Ingénieur/Ingénieure construction",
+   "sede": "Saint-Ouen-sur-Seine, FR",
+   "tipo_contratto": "Intern",
+   "link": "https://jobs.smartrecruiters.com/Artelia/744000166200769",
+   "trovato_il": "2026-12-09T18:25+01:00",
+   "visibile_dal": "2026-12-10T09:00:00+01:00"
   },
   {
    "fonte_id": "artelia",
@@ -450,17 +461,6 @@
    "tipo_contratto": "",
    "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848557/",
    "trovato_il": "2026-12-08T09:12+01:00",
-   "visibile_dal": "2026-12-09T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
-   "id": "1371446757",
-   "titolo": "Environmental Engineering Internship - 2027",
-   "sede": "Austin, TX, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Austin-Environmental-Engineering-Internship-2027-TX-73301/1371446757/",
-   "trovato_il": "2026-12-09T08:41+01:00",
    "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {

@@ -67,15 +67,7 @@
   "giorni": 2,
   "ultimo": "2026-12-09"
  },
- "https://www.schneider-schumacher.de/service/stellenangebote/": {
-  "giorni": 1,
-  "ultimo": "2026-12-09"
- },
  "https://www.frick.org/careers": {
-  "giorni": 1,
-  "ultimo": "2026-12-09"
- },
- "https://spring-architecten.nl/werken-bij/": {
   "giorni": 1,
   "ultimo": "2026-12-09"
  },
@@ -83,7 +75,15 @@
   "giorni": 1,
   "ultimo": "2026-12-09"
  },
- "https://www.supergelb-architekten.de/jobs": {
+ "https://www.bioarch.com.tw/en/recruit/intern/": {
+  "giorni": 1,
+  "ultimo": "2026-12-09"
+ },
+ "https://www.chateaudefontainebleau.fr/ressources-humaines/": {
+  "giorni": 1,
+  "ultimo": "2026-12-09"
+ },
+ "https://www.archliving.it/contatti/": {
   "giorni": 1,
   "ultimo": "2026-12-09"
  }
