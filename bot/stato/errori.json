@@ -43,10 +43,6 @@
   "giorni": 9,
   "ultimo": "2026-12-11"
  },
- "https://www.artic.edu/careers/internships": {
-  "giorni": 8,
-  "ultimo": "2026-12-11"
- },
  "https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs#internship": {
   "giorni": 7,
   "ultimo": "2026-12-11"
@@ -57,18 +53,6 @@
  },
  "https://www.mnhn.fr/fr/emplois-stages": {
   "giorni": 4,
-  "ultimo": "2026-12-11"
- },
- "https://www.ahr.co.uk/careers": {
-  "giorni": 4,
-  "ultimo": "2026-12-11"
- },
- "https://bsharchitects.com/employment-opportunities": {
-  "giorni": 4,
-  "ultimo": "2026-12-11"
- },
- "https://shigerubanarchitects.com/internship/": {
-  "giorni": 2,
   "ultimo": "2026-12-11"
  },
  "https://fnau.org/fr/emploi/stage-masters-6-mois-m2-de-preference-urbanisme-amenagement-geographie-ref-s_11_26_dhnmfg/": {
@@ -83,10 +67,6 @@
   "giorni": 2,
   "ultimo": "2026-12-11"
  },
- "https://www.plasmastudio.com/en/people/jobs-internships": {
-  "giorni": 1,
-  "ultimo": "2026-12-11"
- },
  "https://www.broekbakema.nl/16761/": {
   "giorni": 1,
   "ultimo": "2026-12-11"
@@ -95,11 +75,31 @@
   "giorni": 1,
   "ultimo": "2026-12-11"
  },
- "https://www.bioarch.com.tw/en/recruit/intern/": {
+ "https://perkinswill.com/careers/": {
   "giorni": 1,
   "ultimo": "2026-12-11"
  },
- "https://ambientesc.it/chi-siamo/lavora-con-noi/": {
+ "https://opificiodellepietredure.cultura.gov.it/en/corsi/corsi-e-tirocini/": {
+  "giorni": 1,
+  "ultimo": "2026-12-11"
+ },
+ "https://www.smb.museum/en/about-us/careers/": {
+  "giorni": 1,
+  "ultimo": "2026-12-11"
+ },
+ "https://gulbenkian.pt/en/careers/": {
+  "giorni": 1,
+  "ultimo": "2026-12-11"
+ },
+ "https://rohsska.se/jobb-praktik/": {
+  "giorni": 1,
+  "ultimo": "2026-12-11"
+ },
+ "https://www.bellastock.com/job/": {
+  "giorni": 1,
+  "ultimo": "2026-12-11"
+ },
+ "https://www.momentum-transport.com/careers/": {
   "giorni": 1,
   "ultimo": "2026-12-11"
  }
