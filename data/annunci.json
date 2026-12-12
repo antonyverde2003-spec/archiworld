@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T21:11+01:00",
+ "aggiornato": "2026-12-12T13:20+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -301,17 +301,6 @@
   {
    "fonte_id": "ferrari",
    "org": "Ferrari",
-   "id": "1378094055",
-   "titolo": "After Sales Technical Assistance Acustic Internship (Maranello, Italy)",
-   "sede": "Maranello, IT",
-   "tipo_contratto": "",
-   "link": "https://jobs.ferrari.com/job/Maranello-After-Sales-Technical-Assistance-Acustic-Internship-%28Maranello%2C-Italy%29/1378094055/",
-   "trovato_il": "2026-12-01T12:49+01:00",
-   "visibile_dal": "2026-12-02T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "ferrari",
-   "org": "Ferrari",
    "id": "1378862055",
    "titolo": "Cost Engineering Analyst Internship (Maranello)",
    "sede": "Maranello, IT",
@@ -400,35 +389,13 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1370849357",
-   "titolo": "Civil Engineering Internship - 2027",
-   "sede": "The Woodlands, TX, US",
+   "id": "1372383457",
+   "titolo": "Geotechnical Engineering Internship - 2027",
+   "sede": "Seattle, WA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/The-Woodlands-Civil-Engineering-Internship-2027-TX-77380/1370849357/",
-   "trovato_il": "2026-12-05T05:22+01:00",
-   "visibile_dal": "2026-12-05T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
-   "id": "1370849057",
-   "titolo": "Civil Engineering Internship - 2027",
-   "sede": "Austin, TX, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Austin-Civil-Engineering-Internship-2027-TX-73301/1370849057/",
-   "trovato_il": "2026-12-05T05:22+01:00",
-   "visibile_dal": "2026-12-05T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
-   "id": "1370848557",
-   "titolo": "Civil Engineering Internship - 2027",
-   "sede": "Los Angeles, CA, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Civil-Engineering-Internship-2027-CA-90001/1370848557/",
-   "trovato_il": "2026-12-08T09:12+01:00",
-   "visibile_dal": "2026-12-09T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Seattle-Geotechnical-Engineering-Internship-2027-WA-98101/1372383457/",
+   "trovato_il": "2026-12-12T13:20+01:00",
+   "visibile_dal": "2026-12-13T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
@@ -462,6 +429,17 @@
    "link": "https://apply.mottmac.com/job/Seattle-Transportation-Engineering-Internship-2027-WA-98101/1379462457/",
    "trovato_il": "2026-12-08T09:12+01:00",
    "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1372330157",
+   "titolo": "Tunnels Engineering Internship - 2027",
+   "sede": "Chicago, IL, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Chicago-Tunnels-Engineering-Internship-2027-IL-60290/1372330157/",
+   "trovato_il": "2026-12-12T13:20+01:00",
+   "visibile_dal": "2026-12-13T09:00:00+01:00"
   },
   {
    "fonte_id": "phoenix-design",
