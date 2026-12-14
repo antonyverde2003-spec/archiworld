@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T19:33+01:00",
+ "aggiornato": "2026-12-14T11:45+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -301,17 +301,6 @@
   {
    "fonte_id": "ferrari",
    "org": "Ferrari",
-   "id": "1378862055",
-   "titolo": "Cost Engineering Analyst Internship (Maranello)",
-   "sede": "Maranello, IT",
-   "tipo_contratto": "",
-   "link": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Internship-%28Maranello%29/1378862055/",
-   "trovato_il": "2026-12-01T12:49+01:00",
-   "visibile_dal": "2026-12-02T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "ferrari",
-   "org": "Ferrari",
    "id": "1379703455",
    "titolo": "Engine Design Internship (Maranello)",
    "sede": "Maranello, IT",
@@ -583,17 +572,6 @@
    "link": "https://unstudio.recruitee.com/o/product-design-internship-janfeb-2027",
    "trovato_il": "2026-11-27T19:09+01:00",
    "visibile_dal": "2026-11-28T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "wsp-france",
-   "org": "WSP France",
-   "id": "ec47d0b8-007d-433f-9f12-b2fe5b7af8b0",
-   "titolo": "Stage - Ingénieur(e) Structure H/F",
-   "sede": "",
-   "tipo_contratto": "",
-   "link": "https://wspfrance.teamtailor.com/jobs/8506648-stage-ingenieur-e-structure-h-f",
-   "trovato_il": "2026-12-08T15:56+01:00",
-   "visibile_dal": "2026-12-09T09:00:00+01:00"
   },
   {
    "fonte_id": "wsp-france",
