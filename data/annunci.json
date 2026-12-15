@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T21:05+01:00",
+ "aggiornato": "2026-12-15T17:49+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -246,17 +246,6 @@
   {
    "fonte_id": "egis",
    "org": "Egis",
-   "id": "744000161258319",
-   "titolo": "Stage 2A - 3A - Ingénieur Développement IA Commercial - Structures et Ouvrages d'Art H/F",
-   "sede": "Guyancourt, FR",
-   "tipo_contratto": "Full-time",
-   "link": "https://jobs.smartrecruiters.com/EgisGroup/744000161258319",
-   "trovato_il": "2026-12-08T15:56+01:00",
-   "visibile_dal": "2026-12-09T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "egis",
-   "org": "Egis",
    "id": "744000162018289",
    "titolo": "Stage BAC+5 - Aménagement Urbain & Transport de Surface – H/F",
    "sede": "Saint-Avertin, FR",
@@ -429,6 +418,17 @@
    "link": "https://apply.mottmac.com/job/Chicago-Tunnels-Engineering-Internship-2027-IL-60290/1372330157/",
    "trovato_il": "2026-12-12T13:20+01:00",
    "visibile_dal": "2026-12-13T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "mott-macdonald",
+   "org": "Mott MacDonald",
+   "id": "1373127657",
+   "titolo": "Water Engineering Internship - 2027",
+   "sede": "Iselin, NJ, US",
+   "tipo_contratto": "",
+   "link": "https://apply.mottmac.com/job/Iselin-Water-Engineering-Internship-2027-NJ-08830/1373127657/",
+   "trovato_il": "2026-12-15T17:49+01:00",
+   "visibile_dal": "2026-12-16T09:00:00+01:00"
   },
   {
    "fonte_id": "phoenix-design",
