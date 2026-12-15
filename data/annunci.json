@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T17:49+01:00",
+ "aggiornato": "2026-12-16T00:53+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -286,6 +286,17 @@
    "link": "https://jobs.smartrecruiters.com/EgisGroup/744000163160909",
    "trovato_il": "2026-12-08T15:56+01:00",
    "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "ferrari",
+   "org": "Ferrari",
+   "id": "1378862055",
+   "titolo": "Cost Engineering Analyst Internship (Maranello)",
+   "sede": "Maranello, IT",
+   "tipo_contratto": "",
+   "link": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Internship-%28Maranello%29/1378862055/",
+   "trovato_il": "2026-12-16T00:53+01:00",
+   "visibile_dal": "2026-12-16T09:00:00+01:00"
   },
   {
    "fonte_id": "ferrari",
