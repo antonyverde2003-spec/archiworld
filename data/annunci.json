@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T00:53+01:00",
+ "aggiornato": "2026-12-16T11:12+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -290,13 +290,13 @@
   {
    "fonte_id": "ferrari",
    "org": "Ferrari",
-   "id": "1378862055",
+   "id": "1378862155",
    "titolo": "Cost Engineering Analyst Internship (Maranello)",
    "sede": "Maranello, IT",
    "tipo_contratto": "",
-   "link": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Internship-%28Maranello%29/1378862055/",
-   "trovato_il": "2026-12-16T00:53+01:00",
-   "visibile_dal": "2026-12-16T09:00:00+01:00"
+   "link": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Internship-%28Maranello%29/1378862155/",
+   "trovato_il": "2026-12-16T11:12+01:00",
+   "visibile_dal": "2026-12-17T09:00:00+01:00"
   },
   {
    "fonte_id": "ferrari",
@@ -594,6 +594,17 @@
    "link": "https://wspfrance.teamtailor.com/jobs/8509803-stage-conception-et-amenagement-d-infrastructures-de-transport-h-f",
    "trovato_il": "2026-12-08T15:56+01:00",
    "visibile_dal": "2026-12-09T09:00:00+01:00"
+  },
+  {
+   "fonte_id": "zha",
+   "org": "Zaha Hadid Architects",
+   "id": "2938245",
+   "titolo": "Summer Internship Programme 2027",
+   "sede": "London",
+   "tipo_contratto": "Intern",
+   "link": "https://zha.jobs.personio.com/job/2938245",
+   "trovato_il": "2026-12-16T11:12+01:00",
+   "visibile_dal": "2026-12-17T09:00:00+01:00"
   }
  ]
 }
