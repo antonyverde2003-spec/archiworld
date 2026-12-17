@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T15:56+01:00",
+ "aggiornato": "2026-12-17T04:15+01:00",
  "annunci": [
   {
    "fonte_id": "artelia",
@@ -290,12 +290,12 @@
   {
    "fonte_id": "ferrari",
    "org": "Ferrari",
-   "id": "1378862155",
+   "id": "1378862055",
    "titolo": "Cost Engineering Analyst Internship (Maranello)",
    "sede": "Maranello, IT",
    "tipo_contratto": "",
-   "link": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Internship-%28Maranello%29/1378862155/",
-   "trovato_il": "2026-12-16T11:12+01:00",
+   "link": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Internship-%28Maranello%29/1378862055/",
+   "trovato_il": "2026-12-17T04:15+01:00",
    "visibile_dal": "2026-12-17T09:00:00+01:00"
   },
   {
@@ -378,24 +378,13 @@
   {
    "fonte_id": "mott-macdonald",
    "org": "Mott MacDonald",
-   "id": "1372259657",
-   "titolo": "Highways Engineering Internship - 2027",
-   "sede": "Chicago, IL, US",
+   "id": "1372745457",
+   "titolo": "Geotechnical Engineering Internship - 2027",
+   "sede": "Westwood, MA, US",
    "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Chicago-Highways-Engineering-Internship-2027-IL-60290/1372259657/",
-   "trovato_il": "2026-12-11T13:02+01:00",
-   "visibile_dal": "2026-12-12T09:00:00+01:00"
-  },
-  {
-   "fonte_id": "mott-macdonald",
-   "org": "Mott MacDonald",
-   "id": "1379464757",
-   "titolo": "Structural Engineering Internship - 2027",
-   "sede": "Los Angeles, CA, US",
-   "tipo_contratto": "",
-   "link": "https://apply.mottmac.com/job/Los-Angeles-Structural-Engineering-Internship-2027-CA-90001/1379464757/",
-   "trovato_il": "2026-12-08T09:12+01:00",
-   "visibile_dal": "2026-12-09T09:00:00+01:00"
+   "link": "https://apply.mottmac.com/job/Westwood-Geotechnical-Engineering-Internship-2027-MA-02090/1372745457/",
+   "trovato_il": "2026-12-17T04:15+01:00",
+   "visibile_dal": "2026-12-17T09:00:00+01:00"
   },
   {
    "fonte_id": "mott-macdonald",
